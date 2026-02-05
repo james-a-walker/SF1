@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WH_Shipping_Fee__c</fullName>
+    <label>WH - Shipping Fee</label>
+    <type>Currency</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter applicable shipping fees for WH orders here.  Once entered in this field, in QuickBooks add these fees as the line item: SHIPPING -WHSL</inlineHelpText>
+    <precision>10</precision>
+    <scale>2</scale>
+    <required>false</required>
+</CustomField>

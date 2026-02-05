@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quantity__c</fullName>
+    <label>Quantity</label>
+    <type>Number</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>This reflects the Unit of Measure for the SKU.  NOTE: Never a negative number.  The transaction type deals with additions and subtractions.</inlineHelpText>
+    <precision>12</precision>
+    <scale>2</scale>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

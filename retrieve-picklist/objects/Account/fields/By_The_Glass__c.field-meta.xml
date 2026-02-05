@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>By_The_Glass__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>This is a 3 choice pick list selection.</inlineHelpText>
+    <label>By The Glass</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sauvignon Blanc</fullName>
+                <default>false</default>
+                <label>Sauvignon Blanc</label>
+            </value>
+            <value>
+                <fullName>Lyndenhurst</fullName>
+                <default>false</default>
+                <label>Lyndenhurst</label>
+            </value>
+            <value>
+                <fullName>Sauvignon Blanc and Lyndenhurst</fullName>
+                <default>false</default>
+                <label>Sauvignon Blanc and Lyndenhurst</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purchase_Vol__c</fullName>
+    <externalId>false</externalId>
+    <label>Purchase Vol</label>
+    <summarizedField>DTC_Allocation_Transaction__c.Purchase_Vol__c</summarizedField>
+    <summaryForeignKey>DTC_Allocation_Transaction__c.DTC_Allocation__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

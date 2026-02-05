@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSC_Order__c</fullName>
+    <label>WSC Order #</label>
+    <type>Text</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter the order number provided by WSC</inlineHelpText>
+    <length>8</length>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

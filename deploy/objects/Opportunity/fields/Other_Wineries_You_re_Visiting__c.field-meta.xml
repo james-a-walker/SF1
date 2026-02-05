@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_Wineries_You_re_Visiting__c</fullName>
+    <label>Other Wineries You&apos;re Visiting</label>
+    <type>TextArea</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <required>false</required>
+</CustomField>

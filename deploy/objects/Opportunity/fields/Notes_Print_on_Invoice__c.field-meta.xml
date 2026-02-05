@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notes_Print_on_Invoice__c</fullName>
+    <label>Notes Print on Invoice</label>
+    <type>LongTextArea</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <length>3200</length>
+    <visibleLines>3</visibleLines>
+    <required>false</required>
+</CustomField>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Palletization__c</fullName>
+    <description>WSC code: cases x layers =  total cases/pallet</description>
+    <externalId>false</externalId>
+    <label>Palletization</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>H: 22 x 5 = 110 cases/pallet  (11 cases x 1.19 gallons = 130.78 gallons)</fullName>
+                <default>false</default>
+                <label>H: 22 x 5 = 110 cases/pallet  (11 cases x 1.19 gallons = 130.78 gallons)</label>
+            </value>
+            <value>
+                <fullName>AO: 14 x 4 = 56 cases/pallet  (56 cases x 2.38 gallons = 133.16 gallons)</fullName>
+                <default>false</default>
+                <label>AO: 14 x 4 = 56 cases/pallet  (56 cases x 2.38 gallons = 133.16 gallons)</label>
+            </value>
+            <value>
+                <fullName>BL: 28 x 4 = 112 cases/pallet  (112 cases x 1.19 gallons = 133.16 gallons)</fullName>
+                <default>false</default>
+                <label>BL: 28 x 4 = 112 cases/pallet  (112 cases x 1.19 gallons = 133.16 gallons)</label>
+            </value>
+            <value>
+                <fullName>WB: 5 x 7 =35 cases/pallet  (35 cases x 1.19 gallons = 41.61 gallons)</fullName>
+                <default>false</default>
+                <label>WB: 5 x 7 =35 cases/pallet  (35 cases x 1.19 gallons = 41.61 gallons)</label>
+            </value>
+            <value>
+                <fullName>DL: 9 x 8 = 72 cases/pallet  (72 cases x 1.19 gallons =  85.6 gallons)</fullName>
+                <default>false</default>
+                <label>DL: 9 x 8 = 72 cases/pallet  (72 cases x 1.19 gallons =  85.6 gallons)</label>
+            </value>
+            <value>
+                <fullName>CO: 15 x 3 = 45 cases/pallet  (45 cases x 2.38 gallons = 107 gallons)</fullName>
+                <default>false</default>
+                <label>CO: 15 x 3 = 45 cases/pallet  (45 cases x 2.38 gallons = 107 gallons)</label>
+            </value>
+            <value>
+                <fullName>CL: 9 x 4 = 36 cases/pallet  (36 cases x 2.38 gallons = 85.6 gallons)</fullName>
+                <default>false</default>
+                <label>CL: 9 x 4 = 36 cases/pallet  (36 cases x 2.38 gallons = 85.6 gallons)</label>
+            </value>
+            <value>
+                <fullName>AP: 14 x 4 = 56 cases/pallet (56 cases x 2.38 gallons = 133.16 gallons)</fullName>
+                <default>false</default>
+                <label>AP: 14 x 4 = 56 cases/pallet (56 cases x 2.38 gallons = 133.16 gallons)</label>
+            </value>
+            <value>
+                <fullName>3P: 9 x 7 = 63 cases/pallet (63 cases x 0.594 gallons = 37.45 gallons)</fullName>
+                <default>false</default>
+                <label>3P: 9 x 7 = 63 cases/pallet (63 cases x 0.594 gallons = 37.45 gallons)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_ActualFin__c</fullName>
+    <externalId>false</externalId>
+    <formula>Jan_Actual__c + Feb_Actual__c + Mar_Actual__c + Apr_Actual__c + May_Actual__c + Jun_Actual__c + Jul_Actual__c + Aug_Actual__c + Sep_Actual__c + Oct_Actual__c + Nov_Actual__c + Dec_Actual__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total ($) Actual</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_CP__c</fullName>
+    <label>Email_CP</label>
+    <type>Email</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

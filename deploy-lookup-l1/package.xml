@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Account.rtblCustTypes__c</members>
+        <members>Campaign.rtblCustTypes__c</members>
+        <members>Individual_Allocations__c.Customer_Allocation_Purchase__c</members>
+        <members>Inventory__c.Wine__c</members>
+        <members>Opportunity.Location__c</members>
+        <members>Order.OrderSourceCode__c</members>
+        <members>OrderItem.NormalPriceTable__c</members>
+        <name>CustomField</name>
+    </types>
+    <version>59.0</version>
+</Package>

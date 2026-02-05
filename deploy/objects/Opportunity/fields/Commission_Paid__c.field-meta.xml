@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commission_Paid__c</fullName>
+    <label>Commission Paid?</label>
+    <type>Checkbox</type>
+    <defaultValue>false</defaultValue>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>For noting when a broker has been paid for Closed Opportunities.</inlineHelpText>
+</CustomField>

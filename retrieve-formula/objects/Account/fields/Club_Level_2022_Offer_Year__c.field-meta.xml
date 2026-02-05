@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Club_Level_2022_Offer_Year__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(CS_Volume_2022_Offer_Year_ML__c &gt;= 9000, &quot;Top Spott&quot;,  IF(CS_Volume_2022_Offer_Year_ML__c &gt;= 4500, &quot;Spott On&quot;,  IF(CS_Volume_2022_Offer_Year_ML__c &gt;0, &quot;Low Volume&quot;, &quot;None&quot;) ) )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>&quot;Offer Year&quot; begins March 1st and ends the last day of February the following year.</inlineHelpText>
+    <label>Club Level 2022 Offer Year</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

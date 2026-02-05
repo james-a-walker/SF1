@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Type__c</fullName>
+    <description>Type of visit</description>
+    <externalId>false</externalId>
+    <label>Visit Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Non-Member DTC</fullName>
+                <default>true</default>
+                <label>Non-Member DTC</label>
+            </value>
+            <value>
+                <fullName>Member Visit</fullName>
+                <default>false</default>
+                <label>Member Visit</label>
+            </value>
+            <value>
+                <fullName>Inter-Winery</fullName>
+                <default>false</default>
+                <label>Inter-Winery</label>
+            </value>
+            <value>
+                <fullName>Distributor/Broker</fullName>
+                <default>false</default>
+                <label>Distributor/Broker</label>
+            </value>
+            <value>
+                <fullName>WH Account</fullName>
+                <default>false</default>
+                <label>WH Account</label>
+            </value>
+            <value>
+                <fullName>Media &amp; Press</fullName>
+                <default>false</default>
+                <label>Media &amp; Press</label>
+            </value>
+            <value>
+                <fullName>Happy Hour</fullName>
+                <default>false</default>
+                <label>Happy Hour</label>
+            </value>
+            <value>
+                <fullName>Referral</fullName>
+                <default>false</default>
+                <label>Referral</label>
+            </value>
+            <value>
+                <fullName>Splash</fullName>
+                <default>false</default>
+                <label>Splash</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

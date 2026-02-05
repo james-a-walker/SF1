@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alt_Email__c</fullName>
+    <label>Alt Email</label>
+    <type>Email</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Alternate contact email</inlineHelpText>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alc_Category_14__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( VALUE(Alc_by_Vol__c)&lt;14.00,&quot;&lt;14%&quot;,&quot;=&gt;14%&quot;)</formula>
+    <label>Alc. Category (14%)</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CS_Volume_2022_Offer_Year_ML__c</fullName>
+    <description>Total Volume of CS in ML from offer year indicated in Roll Up field logic</description>
+    <externalId>false</externalId>
+    <label>CS Volume 2022 Offer Year (ML)</label>
+    <summarizedField>Opportunity.Total_CS_Volume_ML__c</summarizedField>
+    <summaryFilterItems>
+        <field>Opportunity.Offer_Year__c</field>
+        <operation>equals</operation>
+        <value>2022</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Opportunity.AccountId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

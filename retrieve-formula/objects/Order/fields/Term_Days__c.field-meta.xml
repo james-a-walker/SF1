@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Term_Days__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISPICKVAL( Term__c , &quot;NET 90 DAYS&quot;),
+90,
+IF(ISPICKVAL(Term__c, &quot;NET 60 DAYS&quot;) || ISPICKVAL(Term__c, &quot;$150 NOW, BAL 60 DAYS&quot;) || ISPICKVAL(Term__c, &quot;NET 60&quot;),
+60,
+IF(ISPICKVAL(Term__c, &quot;35 BUSINESS DAYS&quot;),
+50,
+IF(ISPICKVAL(Term__c, &quot;NET 45 DAYS&quot;) || ISPICKVAL(Term__c, &quot;NET 45&quot;),
+45,
+IF(ISPICKVAL(Term__c, &quot;DEBIT MEMO&quot;) || ISPICKVAL(Term__c, &quot;WILL PAY UPON PICKUP&quot;)  || ISPICKVAL(Term__c, &quot;NET 30 DAYS&quot;)  || ISPICKVAL(Term__c, &quot;CREDIT MEMO/NET 30&quot;)  || ISPICKVAL(Term__c, &quot;7.25% TAX DUE 30 DAYS&quot;)  || ISPICKVAL(Term__c, &quot;30 DAYS&quot;)  || ISPICKVAL(Term__c, &quot;NET 30&quot;),
+30,
+IF(ISPICKVAL(Term__c, &quot;NET 15 DAYS&quot;) || ISPICKVAL(Term__c, &quot;NET 15&quot;),
+15,
+IF(ISPICKVAL(Term__c, &quot;C.O.D.&quot;) || ISPICKVAL(Term__c, &quot;COD&quot;),
+14,
+IF(ISPICKVAL(Term__c, &quot;CREDIT CARD REJECTED&quot;),
+10,
+0
+)
+)
+)
+)
+)
+)
+)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Term Days</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

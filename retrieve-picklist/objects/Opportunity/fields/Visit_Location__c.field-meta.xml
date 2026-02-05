@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Location__c</fullName>
+    <externalId>false</externalId>
+    <label>Visit Location</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Tasting Room</fullName>
+                <default>false</default>
+                <label>Tasting Room</label>
+            </value>
+            <value>
+                <fullName>Conference Room</fullName>
+                <default>false</default>
+                <label>Conference Room</label>
+            </value>
+            <value>
+                <fullName>Estate Fountain</fullName>
+                <default>false</default>
+                <label>Estate Fountain</label>
+            </value>
+            <value>
+                <fullName>Estate pool</fullName>
+                <default>false</default>
+                <label>Estate Pool</label>
+            </value>
+            <value>
+                <fullName>Estate Porch</fullName>
+                <default>false</default>
+                <label>Estate Porch</label>
+            </value>
+            <value>
+                <fullName>Estate Dining Room</fullName>
+                <default>false</default>
+                <label>Estate Dining Room</label>
+            </value>
+            <value>
+                <fullName>Patio</fullName>
+                <default>false</default>
+                <label>Office Patio</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

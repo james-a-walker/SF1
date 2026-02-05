@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>How_Did_You_Hear_of_Us__c</fullName>
+    <label>How Did You Hear of Us?</label>
+    <type>TextArea</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <required>false</required>
+</CustomField>

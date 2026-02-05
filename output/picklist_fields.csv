@@ -1,0 +1,157 @@
+objectName,name,label,type,picklistValues,restrictedPicklist
+AVSFQB__Invoices__ChangeEvent,AVSFQB__Type__c,"Type",picklist,"Invoice;Estimate;SalesOrder",false
+AVSFQB__Invoices__c,AVSFQB__Type__c,"Type",picklist,"Invoice;Estimate;SalesOrder",false
+Account,ANNV1__c,"ANNV1",picklist,"AUO;AUS;AUT;dao;das;dat;HOO;HOS;HOT;N;SAO;SAT;TXO;TXS;TXT",true
+Account,ANNV2__c,"ANNV2",picklist,"N;Mol;Sam;Yia",true
+Account,flag__c,"flag",picklist,"CLY;NON;PUR;SON",true
+Account,BigBottle__c,"BigBottle",picklist,"0;3;F;N;W3",true
+Account,CustPriorityCode__c,"Broker",picklist,"RK;RK/WV;TNWM;MPS;SC;PMDL",true
+Account,Route__c,"Route",picklist,"CN;CS;CT;cw;EX;GS;NV;TR;UP;VN;WC",false
+Account,SpottswoodeContact_Initials__c,"SpottswoodeContact Initials",picklist,"LN;MPS;SC",true
+Account,SPTitle__c,"SPTitle",picklist,"Branch Manager;Brand Manager;Central Manager;Charlotte Mgr;Charlotte Off P. Mgr;Coast Manager;Coast Off P Mgr;Coast On P Mgr;Estates Group;Estates Group Eugene;Fine Wine Mgr;Gen. Sales Mgr;General Manager;Manager;MD Sales Mgr;Northern Manager;On Premise VP;President;Regional Sales Director;Sales Manager;SC/MoCo Sales Manager;Southern Manager;Triangle Mgr;Triangle Off P. Mgr;Triangle On P. Mgr;VP;VP of Sales;Western Manager",true
+Account,TShirtSize__c,"TShirtSize",picklist,"M;L;XXL;2XL",true
+Account,Invoice_Mode__c,"Invoice Mode",picklist,"mail;email",true
+Account,Club_Level__c,"Club Level",picklist,"former;keep on [so];keep on [ts];LH;LH/SB;no;SB;spott on;top spott",true
+Account,By_The_Glass__c,"By The Glass",picklist,"Sauvignon Blanc;Lyndenhurst;Sauvignon Blanc and Lyndenhurst",false
+Account,Territory__c,"Territory",picklist,"San Francisco;Marin;Napa Valley;East Bay;Peninsula",true
+Account,PaymentTerms__c,"PaymentTerms",picklist,"None",false
+Account,Preferred_PaymentMethod__c,"Preferred PaymentMethod",picklist,"None",false
+AccountChangeEvent,ANNV1__c,"ANNV1",picklist,"AUO;AUS;AUT;dao;das;dat;HOO;HOS;HOT;N;SAO;SAT;TXO;TXS;TXT",true
+AccountChangeEvent,ANNV2__c,"ANNV2",picklist,"N;Mol;Sam;Yia",true
+AccountChangeEvent,flag__c,"flag",picklist,"CLY;NON;PUR;SON",true
+AccountChangeEvent,BigBottle__c,"BigBottle",picklist,"0;3;F;N;W3",true
+AccountChangeEvent,CustPriorityCode__c,"Broker",picklist,"RK;RK/WV;TNWM;MPS;SC;PMDL",true
+AccountChangeEvent,Route__c,"Route",picklist,"CN;CS;CT;cw;EX;GS;NV;TR;UP;VN;WC",false
+AccountChangeEvent,SpottswoodeContact_Initials__c,"SpottswoodeContact Initials",picklist,"LN;MPS;SC",true
+AccountChangeEvent,SPTitle__c,"SPTitle",picklist,"Branch Manager;Brand Manager;Central Manager;Charlotte Mgr;Charlotte Off P. Mgr;Coast Manager;Coast Off P Mgr;Coast On P Mgr;Estates Group;Estates Group Eugene;Fine Wine Mgr;Gen. Sales Mgr;General Manager;Manager;MD Sales Mgr;Northern Manager;On Premise VP;President;Regional Sales Director;Sales Manager;SC/MoCo Sales Manager;Southern Manager;Triangle Mgr;Triangle Off P. Mgr;Triangle On P. Mgr;VP;VP of Sales;Western Manager",true
+AccountChangeEvent,TShirtSize__c,"TShirtSize",picklist,"M;L;XXL;2XL",true
+AccountChangeEvent,Invoice_Mode__c,"Invoice Mode",picklist,"mail;email",true
+AccountChangeEvent,Club_Level__c,"Club Level",picklist,"former;keep on [so];keep on [ts];LH;LH/SB;no;SB;spott on;top spott",true
+AccountChangeEvent,By_The_Glass__c,"By The Glass",picklist,"Sauvignon Blanc;Lyndenhurst;Sauvignon Blanc and Lyndenhurst",false
+AccountChangeEvent,Territory__c,"Territory",picklist,"San Francisco;Marin;Napa Valley;East Bay;Peninsula",true
+AccountChangeEvent,PaymentTerms__c,"PaymentTerms",picklist,"None",false
+AccountChangeEvent,Preferred_PaymentMethod__c,"Preferred PaymentMethod",picklist,"None",false
+AccountContactRelation,Relationship_Strength__c,"Relationship Strength",picklist,"Strong;Neutral;Weak",true
+AccountContactRelationChangeEvent,Relationship_Strength__c,"Relationship Strength",picklist,"Strong;Neutral;Weak",true
+Campaign,Channel__c,"Channel",picklist,"Direct Mail;Distributors;Export;Library/Promo;Other;Restaurant in CA;Retail in California;Broker",true
+CampaignChangeEvent,Channel__c,"Channel",picklist,"Direct Mail;Distributors;Export;Library/Promo;Other;Restaurant in CA;Retail in California;Broker",true
+CampaignMember,Comments__c,"Comments",picklist,"Below Purchase Requirement;Switched To Another Allocation",false
+CampaignMemberChangeEvent,Comments__c,"Comments",picklist,"Below Purchase Requirement;Switched To Another Allocation",false
+CaseBudget__ChangeEvent,Channel__c,"Channel",picklist,"DM - Web/Other;DM -  Pre-Release Onsite & Event;DM - Pre-Release Web/Other;DM - Free Wine;DM - Onsite & Event;D;EX;RS;R;WD - Promo;D - BTG;RS - BTG",true
+CaseBudget__ChangeEvent,Product_Family__c,"Product Family",picklist,"Estate Cabernet;Lyndenhurst;Sauvignon Blanc;Mary's Block;Field Book Spring Creek;Field Book Rossi",true
+CaseBudget__c,Channel__c,"Channel",picklist,"DM - Web/Other;DM -  Pre-Release Onsite & Event;DM - Pre-Release Web/Other;DM - Free Wine;DM - Onsite & Event;D;EX;RS;R;WD - Promo;D - BTG;RS - BTG",true
+CaseBudget__c,Product_Family__c,"Product Family",picklist,"Estate Cabernet;Lyndenhurst;Sauvignon Blanc;Mary's Block;Field Book Spring Creek;Field Book Rossi",true
+CloudingoAgent__Log__ChangeEvent,CloudingoAgent__Priority__c,"Priority",picklist,"Error;Fatal;Info",false
+CloudingoAgent__Log__c,CloudingoAgent__Priority__c,"Priority",picklist,"Error;Fatal;Info",false
+DTC_Allocation_Transaction__ChangeEvent,Product_Family__c,"Product Family",picklist,"None;Sauvignon Blanc;Cabernet Sauvignon;Lyndenhurst;Field Book Syrah;Field Book Albarino;Mary’s Block",true
+DTC_Allocation_Transaction__c,Product_Family__c,"Product Family",picklist,"None;Sauvignon Blanc;Cabernet Sauvignon;Lyndenhurst;Field Book Syrah;Field Book Albarino;Mary’s Block",true
+DTC_Allocation__ChangeEvent,Club_Level__c,"Club Level",picklist,"Top Spott;Spott On;Low Volume;None",true
+DTC_Allocation__ChangeEvent,Product_Family__c,"Product Family",picklist,"None;Sauvignon Blanc;Cabernet Sauvignon;Lyndenhurst;Field Book Syrah;Field Book Albarino;Mary’s Block",true
+DTC_Allocation__c,Club_Level__c,"Club Level",picklist,"Top Spott;Spott On;Low Volume;None",true
+DTC_Allocation__c,Product_Family__c,"Product Family",picklist,"None;Sauvignon Blanc;Cabernet Sauvignon;Lyndenhurst;Field Book Syrah;Field Book Albarino;Mary’s Block",true
+Individual_Allocations__ChangeEvent,Club_Level__c,"Club Level",picklist,"Top Spott;Spott On;None",true
+Individual_Allocations__c,Club_Level__c,"Club Level",picklist,"Top Spott;Spott On;None",true
+Inventory_Transaction__ChangeEvent,Transaction_Type__c,"Transaction Type",picklist,"Add Inventory;Transfer From;Transfer To;Shipped;Shrinkage;Adjustment Increase;Adjustment Decrease;Ordered;Return To Inventory",true
+Inventory_Transaction__c,Transaction_Type__c,"Transaction Type",picklist,"Add Inventory;Transfer From;Transfer To;Shipped;Shrinkage;Adjustment Increase;Adjustment Decrease;Ordered;Return To Inventory",true
+Mogli_SMS__ApplicationSettings__ChangeEvent,Mogli_SMS__Allow_Notifications_For__c,"Allow Notifications For",picklist,"Any incoming SMS;Only incoming SMS from a contact I own;Only incoming SMS from a lead I own;Only incoming SMS from contacts and leads I own",true
+Mogli_SMS__ApplicationSettings__ChangeEvent,Mogli_SMS__Association_Strategy__c,"Association Strategy",picklist,"Record has no related Contact or Lead record;Record has no related Integrated object records",true
+Mogli_SMS__ApplicationSettings__ChangeEvent,Mogli_SMS__DefaultGatewayMode__c,"Default Gateway Mode",picklist,"Default Gateway;User’s Assigned Phone Number",true
+Mogli_SMS__ApplicationSettings__ChangeEvent,Mogli_SMS__Notify_When__c,"Notify Me When",picklist,"Only show SMS notifications when I’m in the Mogli app;Always show SMS notifications, regardless of the app;Never",true
+Mogli_SMS__ApplicationSettings__ChangeEvent,Mogli_SMS__Scheduled_Job_Time_Unit__c,"Scheduled Job Time Unit",picklist,"Minutes;Hours",true
+Mogli_SMS__ApplicationSettings__c,Mogli_SMS__Allow_Notifications_For__c,"Allow Notifications For",picklist,"Any incoming SMS;Only incoming SMS from a contact I own;Only incoming SMS from a lead I own;Only incoming SMS from contacts and leads I own",true
+Mogli_SMS__ApplicationSettings__c,Mogli_SMS__Association_Strategy__c,"Association Strategy",picklist,"Record has no related Contact or Lead record;Record has no related Integrated object records",true
+Mogli_SMS__ApplicationSettings__c,Mogli_SMS__DefaultGatewayMode__c,"Default Gateway Mode",picklist,"Default Gateway;User’s Assigned Phone Number",true
+Mogli_SMS__ApplicationSettings__c,Mogli_SMS__Notify_When__c,"Notify Me When",picklist,"Only show SMS notifications when I’m in the Mogli app;Always show SMS notifications, regardless of the app;Never",true
+Mogli_SMS__ApplicationSettings__c,Mogli_SMS__Scheduled_Job_Time_Unit__c,"Scheduled Job Time Unit",picklist,"Minutes;Hours",true
+Mogli_SMS__AsyncTaskManager__ChangeEvent,Mogli_SMS__Priority__c,"Priority",picklist,"None;Low;Medium;High",true
+Mogli_SMS__AsyncTaskManager__c,Mogli_SMS__Priority__c,"Priority",picklist,"None;Low;Medium;High",true
+Mogli_SMS__Domain__ChangeEvent,Mogli_SMS__Status__c,"Status",picklist,"New;Certificate Pending;Certificate Issued;Register Domain;Domain Pending;Active;Inactive",true
+Mogli_SMS__Domain__c,Mogli_SMS__Status__c,"Status",picklist,"New;Certificate Pending;Certificate Issued;Register Domain;Domain Pending;Active;Inactive",true
+Mogli_SMS__FormTemplate__ChangeEvent,Mogli_SMS__Status__c,"Status",picklist,"Draft;Active;Retired",false
+Mogli_SMS__FormTemplate__c,Mogli_SMS__Status__c,"Status",picklist,"Draft;Active;Retired",false
+Mogli_SMS__Form__ChangeEvent,Mogli_SMS__Status__c,"Status",picklist,"Active;Complete",false
+Mogli_SMS__Form__c,Mogli_SMS__Status__c,"Status",picklist,"Active;Complete",false
+Mogli_SMS__Gateway__ChangeEvent,Mogli_SMS__Language__c,"Voice",picklist,"en-US;en-gb;es-US;fr-FR;de-DE",true
+Mogli_SMS__Gateway__ChangeEvent,Mogli_SMS__Voice_Type__c,"Voice Type",picklist,"Text to Voice;File to Voice",true
+Mogli_SMS__Gateway__c,Mogli_SMS__Language__c,"Voice",picklist,"en-US;en-gb;es-US;fr-FR;de-DE",true
+Mogli_SMS__Gateway__c,Mogli_SMS__Voice_Type__c,"Voice Type",picklist,"Text to Voice;File to Voice",true
+Mogli_SMS__Log__ChangeEvent,Mogli_SMS__Type__c,"Type",picklist,"NONE;ERROR;WARN;INFO;DEBUG",true
+Mogli_SMS__Log__c,Mogli_SMS__Type__c,"Type",picklist,"NONE;ERROR;WARN;INFO;DEBUG",true
+Mogli_SMS__Mogli_Event__ChangeEvent,Mogli_SMS__Type__c,"Type",picklist,"1:1;Round Robin;RSVP",true
+Mogli_SMS__Mogli_Event__c,Mogli_SMS__Type__c,"Type",picklist,"1:1;Round Robin;RSVP",true
+Mogli_SMS__NotificationGatewayUserSetting__ChangeEvent,Mogli_SMS__AllowNotificationsFrom__c,"Allow Notifications From",picklist,"All;Owned;None",true
+Mogli_SMS__NotificationGatewayUserSetting__c,Mogli_SMS__AllowNotificationsFrom__c,"Allow Notifications From",picklist,"All;Owned;None",true
+Mogli_SMS__Notification_Settings__ChangeEvent,Mogli_SMS__Allow_Notifications_For__c,"Allow Notifications For",picklist,"Any incoming SMS;Only incoming SMS from a Contact I own;Only incoming SMS from a Lead I own;Only incoming SMS from Contacts and Leads I own;Do not show any SMS notifications",true
+Mogli_SMS__Notification_Settings__c,Mogli_SMS__Allow_Notifications_For__c,"Allow Notifications For",picklist,"Any incoming SMS;Only incoming SMS from a Contact I own;Only incoming SMS from a Lead I own;Only incoming SMS from Contacts and Leads I own;Do not show any SMS notifications",true
+Mogli_SMS__SMS_UserAcknowledge__ChangeEvent,Mogli_SMS__ViewedState__c,"ViewedState",picklist,"Viewed;Failed Filter",true
+Mogli_SMS__SMS_UserAcknowledge__c,Mogli_SMS__ViewedState__c,"ViewedState",picklist,"Viewed;Failed Filter",true
+Mogli_SMS__SMS__ChangeEvent,Mogli_SMS__Direction__c,"Direction",picklist,"Incoming;Outgoing",false
+Mogli_SMS__SMS__ChangeEvent,Mogli_SMS__Status__c,"Status",picklist,"Scheduled;Queued;Ready To Send;Sending;Sent Successfully;Received Successfully;Error",false
+Mogli_SMS__SMS__c,Mogli_SMS__Direction__c,"Direction",picklist,"Incoming;Outgoing",false
+Mogli_SMS__SMS__c,Mogli_SMS__Status__c,"Status",picklist,"Scheduled;Queued;Ready To Send;Sending;Sent Successfully;Received Successfully;Error",false
+Mogli_SMS__URL__ChangeEvent,Mogli_SMS__Status__c,"Status",picklist,"Active;Inactive",true
+Mogli_SMS__URL__c,Mogli_SMS__Status__c,"Status",picklist,"Active;Inactive",true
+Opportunity,Loss_Reason__c,"Loss Reason",picklist,"Lost to Competitor;No Budget / Lost Funding;No Decision / Non-Responsive;Price;Other",false
+Opportunity,AVSFQB__Generate_Object__c,"Generate",picklist,"None;Estimate;Invoice;SalesOrder;SalesReceipt",false
+Opportunity,AVSFQB__Product_Name__c,"Product Name",picklist,"DBSync;AppMashup (Salesforce.com & QuickBooks);AssessRight",false
+Opportunity,AVSFQB__QuickBooks_ItemType__c,"QuickBooks ItemType",picklist,"ItemService;ItemNonInventory;ItemOtherCharge;ItemInventory;ItemInventoryAssembly;ItemFixedAsset;ItemSubtotal;ItemDiscount;ItemPayment;ItemGroup",false
+Opportunity,Term__c,"Term",picklist,"$150 NOW, BAL 60 DAYS;30 DAYS;35 BUSINESS DAYS;50% OF WHOLESALE;7.25% TAX DUE 30 DAYS;ADJ FOR LIBRARY USE;ADJUSTMENT;ADJUST PROMO;ADJUST PROMO ACCOUNT;AJDUSTMENT TO 7665;BALANCE DUE;C.O.D.;CABERNET SAUV. 1987;CHECK RETURNED;COD;CREDIT;CREDIT ADJUSTMENT;CREDIT CARD PAYMENT;CREDIT CARD REJECTED;CREDIT MEMO;CREDIT MEMO/BAL DUE;CREDIT MEMO/NET 30;CREDIT MEMO-ADJUST;CREDIT MEMO FOR TRADE;CREDIT ON ACCOUNT;CREDIT ON INVOICE;DEBIT MEMO;DUE BY SEPT. 1ST;DUE JAN. 15, 1993;EVENT USE;EXCHANGE FOR INVOICE;EXTRA CHARGE;FOOD AND WINE GALA;FOR CAFE MAX;FOR TOM STEVENS- OR;FOR WENTE BROS DINNER;FREE OF CHARGE;FUTURES - DUE MAY 1;FUTURES - DUE MAY 1st;HANDLING CHARGE DUE;HOLD FOR PAYMENT DUE;INTEREST CHARGE;INTERNAL CREDIT MEMO;LIBRARY ADJUSTMENT;LIBRARY USE;LIBRARY USE ADJUSTMNT;LIBRARY USED;LOSS REPLACEMENT;LOST ITEM;LOST SHIPMENT;NET 15;NET 15 DAYS;NET 30;NET 30 DAYS;NET 45;NET 45 DAYS;NET 60;NET 60 DAYS;NET 90 DAYS;NET DUE 5/30/93;NET DUE PRIOR TO SHIP;NET PRIOR TO SHIPPING;NO CHARGE;PAID;PAID BY CREDIT CARD;PAID IN FULL;PAID UPON PICKUP;PARTIAL PAYMENT REC'D;PARTIAL PAYMENT RECD;Payable on Receipt;PAYABLE UPON RECEIPT;PAYEMENT RECEIVED;PAYMENT APPLIED;PAYMENT BY CREDIT CRD;PAYMENT DEFERRED;PAYMENT DUE AT PICKUP;PAYMENT DUE ON PICKUP;PAYMENT RECEIVED;PAYMENT RECEIVED0;PAYMENT UPON PICKUP;PAY PRIOR TO SHIPPING;PAY UPON DELIVERY;PAY UPON PICKUP;PAY UPON PICK-UP;PLEASE VERIFY CC #;PRE-PAID;PREPAID - PAYMT RECD;PREPAID - RECEIVED;PREPAY;PRE PAY;PRE-PAY;PREPAYMENT REQUIRED;PROMO ADJUSTMENT;PROMO CREDIT-NOT USED;PROMOTIONAL USE;PROMOTION USE;PROMO USE OF LIB WINE;SALES TAX ONLY;SHIPPING COST DUE;SHIP UPON PAYMENT;SINGER & FOY TASTING;SOLD TO BILL FISHER;SOLD TO DIRECT IMPORT;SOLD TO RUSTY STAUB;SOLD TO SEEGUL #8083;THIS INV VOIDED;TRADE;TRADE TO BOB LARKIN;UPS TO REPLACE LOSS;USED FOR CA CLUB LNCH;USED FOR FIVE FEET;USE OF LIBRARY WINE;WENTE BROS DINNER;WILL CALL TO SHIP;WILL PAY AT PICKUP;WILL PAY ON DELIVERY;WILL PAY UPON PICKUP;WINE EXP & CHEFS/HELL;WINE EXPERIENCE, ETC.",true
+Opportunity,Visit_Location__c,"Visit Location",picklist,"Tasting Room;Conference Room;Estate Fountain;Estate pool;Estate Porch;Estate Dining Room;Patio",true
+Opportunity,Visit_Referral_Source__c,"Visit Referral Source",picklist,"None;Restaurant;Retailer;Personal Referral;Distributor;Exporter;Event",true
+Opportunity,Visit_Tour_Conductor__c,"Visit Tour Conductor",picklist,"GR;VF;PC;BR;MS;HdS;BN;YS;AW;MR;CM;TM;LN;None",false
+Opportunity,Visit_Type__c,"Visit Type",picklist,"Non-Member DTC;Member Visit;Inter-Winery;Distributor/Broker;WH Account;Media & Press;Happy Hour;Referral;Splash",true
+Opportunity,Priority_Status__c,"Priority Status",picklist,"VIP",true
+OpportunityChangeEvent,Loss_Reason__c,"Loss Reason",picklist,"Lost to Competitor;No Budget / Lost Funding;No Decision / Non-Responsive;Price;Other",false
+OpportunityChangeEvent,AVSFQB__Generate_Object__c,"Generate",picklist,"None;Estimate;Invoice;SalesOrder;SalesReceipt",false
+OpportunityChangeEvent,AVSFQB__Product_Name__c,"Product Name",picklist,"DBSync;AppMashup (Salesforce.com & QuickBooks);AssessRight",false
+OpportunityChangeEvent,AVSFQB__QuickBooks_ItemType__c,"QuickBooks ItemType",picklist,"ItemService;ItemNonInventory;ItemOtherCharge;ItemInventory;ItemInventoryAssembly;ItemFixedAsset;ItemSubtotal;ItemDiscount;ItemPayment;ItemGroup",false
+OpportunityChangeEvent,Term__c,"Term",picklist,"$150 NOW, BAL 60 DAYS;30 DAYS;35 BUSINESS DAYS;50% OF WHOLESALE;7.25% TAX DUE 30 DAYS;ADJ FOR LIBRARY USE;ADJUSTMENT;ADJUST PROMO;ADJUST PROMO ACCOUNT;AJDUSTMENT TO 7665;BALANCE DUE;C.O.D.;CABERNET SAUV. 1987;CHECK RETURNED;COD;CREDIT;CREDIT ADJUSTMENT;CREDIT CARD PAYMENT;CREDIT CARD REJECTED;CREDIT MEMO;CREDIT MEMO/BAL DUE;CREDIT MEMO/NET 30;CREDIT MEMO-ADJUST;CREDIT MEMO FOR TRADE;CREDIT ON ACCOUNT;CREDIT ON INVOICE;DEBIT MEMO;DUE BY SEPT. 1ST;DUE JAN. 15, 1993;EVENT USE;EXCHANGE FOR INVOICE;EXTRA CHARGE;FOOD AND WINE GALA;FOR CAFE MAX;FOR TOM STEVENS- OR;FOR WENTE BROS DINNER;FREE OF CHARGE;FUTURES - DUE MAY 1;FUTURES - DUE MAY 1st;HANDLING CHARGE DUE;HOLD FOR PAYMENT DUE;INTEREST CHARGE;INTERNAL CREDIT MEMO;LIBRARY ADJUSTMENT;LIBRARY USE;LIBRARY USE ADJUSTMNT;LIBRARY USED;LOSS REPLACEMENT;LOST ITEM;LOST SHIPMENT;NET 15;NET 15 DAYS;NET 30;NET 30 DAYS;NET 45;NET 45 DAYS;NET 60;NET 60 DAYS;NET 90 DAYS;NET DUE 5/30/93;NET DUE PRIOR TO SHIP;NET PRIOR TO SHIPPING;NO CHARGE;PAID;PAID BY CREDIT CARD;PAID IN FULL;PAID UPON PICKUP;PARTIAL PAYMENT REC'D;PARTIAL PAYMENT RECD;Payable on Receipt;PAYABLE UPON RECEIPT;PAYEMENT RECEIVED;PAYMENT APPLIED;PAYMENT BY CREDIT CRD;PAYMENT DEFERRED;PAYMENT DUE AT PICKUP;PAYMENT DUE ON PICKUP;PAYMENT RECEIVED;PAYMENT RECEIVED0;PAYMENT UPON PICKUP;PAY PRIOR TO SHIPPING;PAY UPON DELIVERY;PAY UPON PICKUP;PAY UPON PICK-UP;PLEASE VERIFY CC #;PRE-PAID;PREPAID - PAYMT RECD;PREPAID - RECEIVED;PREPAY;PRE PAY;PRE-PAY;PREPAYMENT REQUIRED;PROMO ADJUSTMENT;PROMO CREDIT-NOT USED;PROMOTIONAL USE;PROMOTION USE;PROMO USE OF LIB WINE;SALES TAX ONLY;SHIPPING COST DUE;SHIP UPON PAYMENT;SINGER & FOY TASTING;SOLD TO BILL FISHER;SOLD TO DIRECT IMPORT;SOLD TO RUSTY STAUB;SOLD TO SEEGUL #8083;THIS INV VOIDED;TRADE;TRADE TO BOB LARKIN;UPS TO REPLACE LOSS;USED FOR CA CLUB LNCH;USED FOR FIVE FEET;USE OF LIBRARY WINE;WENTE BROS DINNER;WILL CALL TO SHIP;WILL PAY AT PICKUP;WILL PAY ON DELIVERY;WILL PAY UPON PICKUP;WINE EXP & CHEFS/HELL;WINE EXPERIENCE, ETC.",true
+OpportunityChangeEvent,Visit_Location__c,"Visit Location",picklist,"Tasting Room;Conference Room;Estate Fountain;Estate pool;Estate Porch;Estate Dining Room;Patio",true
+OpportunityChangeEvent,Visit_Referral_Source__c,"Visit Referral Source",picklist,"None;Restaurant;Retailer;Personal Referral;Distributor;Exporter;Event",true
+OpportunityChangeEvent,Visit_Tour_Conductor__c,"Visit Tour Conductor",picklist,"GR;VF;PC;BR;MS;HdS;BN;YS;AW;MR;CM;TM;LN;None",false
+OpportunityChangeEvent,Visit_Type__c,"Visit Type",picklist,"Non-Member DTC;Member Visit;Inter-Winery;Distributor/Broker;WH Account;Media & Press;Happy Hour;Referral;Splash",true
+OpportunityChangeEvent,Priority_Status__c,"Priority Status",picklist,"VIP",true
+Order,Generate__c,"Generate",picklist,"SalesOrder",false
+Order,Term__c,"Term",picklist,"$150 NOW, BAL 60 DAYS;30 DAYS;35 BUSINESS DAYS;50% OF WHOLESALE;7.25% TAX DUE 30 DAYS;ADJ FOR LIBRARY USE;ADJUSTMENT;ADJUST PROMO;ADJUST PROMO ACCOUNT;AJDUSTMENT TO 7665;BALANCE DUE;C.O.D.;CABERNET SAUV. 1987;CHECK RETURNED;COD;CREDIT;CREDIT ADJUSTMENT;CREDIT CARD PAYMENT;CREDIT CARD REJECTED;CREDIT MEMO;CREDIT MEMO/BAL DUE;CREDIT MEMO/NET 30;CREDIT MEMO-ADJUST;CREDIT MEMO FOR TRADE;CREDIT ON ACCOUNT;CREDIT ON INVOICE;DEBIT MEMO;DUE BY SEPT. 1ST;DUE JAN. 15, 1993;EVENT USE;EXCHANGE FOR INVOICE;EXTRA CHARGE;FOOD AND WINE GALA;FOR CAFE MAX;FOR TOM STEVENS- OR;FOR WENTE BROS DINNER;FREE OF CHARGE;FUTURES - DUE MAY 1;FUTURES - DUE MAY 1st;HANDLING CHARGE DUE;HOLD FOR PAYMENT DUE;INTEREST CHARGE;INTERNAL CREDIT MEMO;LIBRARY ADJUSTMENT;LIBRARY USE;LIBRARY USE ADJUSTMNT;LIBRARY USED;LOSS REPLACEMENT;LOST ITEM;LOST SHIPMENT;NET 15;NET 15 DAYS;NET 30;NET 30 DAYS;NET 45;NET 45 DAYS;NET 60;NET 60 DAYS;NET 90 DAYS;NET DUE 5/30/93;NET DUE PRIOR TO SHIP;NET PRIOR TO SHIPPING;NO CHARGE;PAID;PAID BY CREDIT CARD;PAID IN FULL;PAID UPON PICKUP;PARTIAL PAYMENT REC'D;PARTIAL PAYMENT RECD;Payable on Receipt;PAYABLE UPON RECEIPT;PAYEMENT RECEIVED;PAYMENT APPLIED;PAYMENT BY CREDIT CRD;PAYMENT DEFERRED;PAYMENT DUE AT PICKUP;PAYMENT DUE ON PICKUP;PAYMENT RECEIVED;PAYMENT RECEIVED0;PAYMENT UPON PICKUP;PAY PRIOR TO SHIPPING;PAY UPON DELIVERY;PAY UPON PICKUP;PAY UPON PICK-UP;PLEASE VERIFY CC #;PRE-PAID;PREPAID - PAYMT RECD;PREPAID - RECEIVED;PREPAY;PRE PAY;PRE-PAY;PREPAYMENT REQUIRED;PROMO ADJUSTMENT;PROMO CREDIT-NOT USED;PROMOTIONAL USE;PROMOTION USE;PROMO USE OF LIB WINE;SALES TAX ONLY;SHIPPING COST DUE;SHIP UPON PAYMENT;SINGER & FOY TASTING;SOLD TO BILL FISHER;SOLD TO DIRECT IMPORT;SOLD TO RUSTY STAUB;SOLD TO SEEGUL #8083;THIS INV VOIDED;TRADE;TRADE TO BOB LARKIN;UPS TO REPLACE LOSS;USED FOR CA CLUB LNCH;USED FOR FIVE FEET;USE OF LIBRARY WINE;WENTE BROS DINNER;WILL CALL TO SHIP;WILL PAY AT PICKUP;WILL PAY ON DELIVERY;WILL PAY UPON PICKUP;WINE EXP & CHEFS/HELL;WINE EXPERIENCE, ETC.",true
+Order,Wine_Service_Carrier_Code__c,"Wine Service Carrier Code",picklist,"FEX;FEXCC;FXE;FXG;FXO;FXP;GSO;HAL;PDS;PIC;UP1;UP2;UP3;UPS;UPSNS",true
+Order,New_Vine_Order_Type__c,"New Vine Order Type",picklist,"CMBO;EMER;GSET;STND",true
+OrderChangeEvent,Generate__c,"Generate",picklist,"SalesOrder",false
+OrderChangeEvent,Term__c,"Term",picklist,"$150 NOW, BAL 60 DAYS;30 DAYS;35 BUSINESS DAYS;50% OF WHOLESALE;7.25% TAX DUE 30 DAYS;ADJ FOR LIBRARY USE;ADJUSTMENT;ADJUST PROMO;ADJUST PROMO ACCOUNT;AJDUSTMENT TO 7665;BALANCE DUE;C.O.D.;CABERNET SAUV. 1987;CHECK RETURNED;COD;CREDIT;CREDIT ADJUSTMENT;CREDIT CARD PAYMENT;CREDIT CARD REJECTED;CREDIT MEMO;CREDIT MEMO/BAL DUE;CREDIT MEMO/NET 30;CREDIT MEMO-ADJUST;CREDIT MEMO FOR TRADE;CREDIT ON ACCOUNT;CREDIT ON INVOICE;DEBIT MEMO;DUE BY SEPT. 1ST;DUE JAN. 15, 1993;EVENT USE;EXCHANGE FOR INVOICE;EXTRA CHARGE;FOOD AND WINE GALA;FOR CAFE MAX;FOR TOM STEVENS- OR;FOR WENTE BROS DINNER;FREE OF CHARGE;FUTURES - DUE MAY 1;FUTURES - DUE MAY 1st;HANDLING CHARGE DUE;HOLD FOR PAYMENT DUE;INTEREST CHARGE;INTERNAL CREDIT MEMO;LIBRARY ADJUSTMENT;LIBRARY USE;LIBRARY USE ADJUSTMNT;LIBRARY USED;LOSS REPLACEMENT;LOST ITEM;LOST SHIPMENT;NET 15;NET 15 DAYS;NET 30;NET 30 DAYS;NET 45;NET 45 DAYS;NET 60;NET 60 DAYS;NET 90 DAYS;NET DUE 5/30/93;NET DUE PRIOR TO SHIP;NET PRIOR TO SHIPPING;NO CHARGE;PAID;PAID BY CREDIT CARD;PAID IN FULL;PAID UPON PICKUP;PARTIAL PAYMENT REC'D;PARTIAL PAYMENT RECD;Payable on Receipt;PAYABLE UPON RECEIPT;PAYEMENT RECEIVED;PAYMENT APPLIED;PAYMENT BY CREDIT CRD;PAYMENT DEFERRED;PAYMENT DUE AT PICKUP;PAYMENT DUE ON PICKUP;PAYMENT RECEIVED;PAYMENT RECEIVED0;PAYMENT UPON PICKUP;PAY PRIOR TO SHIPPING;PAY UPON DELIVERY;PAY UPON PICKUP;PAY UPON PICK-UP;PLEASE VERIFY CC #;PRE-PAID;PREPAID - PAYMT RECD;PREPAID - RECEIVED;PREPAY;PRE PAY;PRE-PAY;PREPAYMENT REQUIRED;PROMO ADJUSTMENT;PROMO CREDIT-NOT USED;PROMOTIONAL USE;PROMOTION USE;PROMO USE OF LIB WINE;SALES TAX ONLY;SHIPPING COST DUE;SHIP UPON PAYMENT;SINGER & FOY TASTING;SOLD TO BILL FISHER;SOLD TO DIRECT IMPORT;SOLD TO RUSTY STAUB;SOLD TO SEEGUL #8083;THIS INV VOIDED;TRADE;TRADE TO BOB LARKIN;UPS TO REPLACE LOSS;USED FOR CA CLUB LNCH;USED FOR FIVE FEET;USE OF LIBRARY WINE;WENTE BROS DINNER;WILL CALL TO SHIP;WILL PAY AT PICKUP;WILL PAY ON DELIVERY;WILL PAY UPON PICKUP;WINE EXP & CHEFS/HELL;WINE EXPERIENCE, ETC.",true
+OrderChangeEvent,Wine_Service_Carrier_Code__c,"Wine Service Carrier Code",picklist,"FEX;FEXCC;FXE;FXG;FXO;FXP;GSO;HAL;PDS;PIC;UP1;UP2;UP3;UPS;UPSNS",true
+OrderChangeEvent,New_Vine_Order_Type__c,"New Vine Order Type",picklist,"CMBO;EMER;GSET;STND",true
+Product2,Bottle_Size__c,"Bottle Size",picklist,"1.5L;375ml;3L;6L;750ml;9L;magnum;<n/a>",true
+Product2,AVSFQB__QuickBooks_ItemType__c,"QuickBooks Item Type",picklist,"ItemService;ItemNonInventory;ItemOtherCharge;ItemInventory;ItemInventoryAssembly;ItemDiscount",false
+Product2,Palletization__c,"Palletization",picklist,"H: 22 x 5 = 110 cases/pallet  (11 cases x 1.19 gallons = 130.78 gallons);AO: 14 x 4 = 56 cases/pallet  (56 cases x 2.38 gallons = 133.16 gallons);BL: 28 x 4 = 112 cases/pallet  (112 cases x 1.19 gallons = 133.16 gallons);WB: 5 x 7 =35 cases/pallet  (35 cases x 1.19 gallons = 41.61 gallons);DL: 9 x 8 = 72 cases/pallet  (72 cases x 1.19 gallons =  85.6 gallons);CO: 15 x 3 = 45 cases/pallet  (45 cases x 2.38 gallons = 107 gallons);CL: 9 x 4 = 36 cases/pallet  (36 cases x 2.38 gallons = 85.6 gallons);AP: 14 x 4 = 56 cases/pallet (56 cases x 2.38 gallons = 133.16 gallons);3P: 9 x 7 = 63 cases/pallet (63 cases x 0.594 gallons = 37.45 gallons)",true
+Product2ChangeEvent,Bottle_Size__c,"Bottle Size",picklist,"1.5L;375ml;3L;6L;750ml;9L;magnum;<n/a>",true
+Product2ChangeEvent,AVSFQB__QuickBooks_ItemType__c,"QuickBooks Item Type",picklist,"ItemService;ItemNonInventory;ItemOtherCharge;ItemInventory;ItemInventoryAssembly;ItemDiscount",false
+Product2ChangeEvent,Palletization__c,"Palletization",picklist,"H: 22 x 5 = 110 cases/pallet  (11 cases x 1.19 gallons = 130.78 gallons);AO: 14 x 4 = 56 cases/pallet  (56 cases x 2.38 gallons = 133.16 gallons);BL: 28 x 4 = 112 cases/pallet  (112 cases x 1.19 gallons = 133.16 gallons);WB: 5 x 7 =35 cases/pallet  (35 cases x 1.19 gallons = 41.61 gallons);DL: 9 x 8 = 72 cases/pallet  (72 cases x 1.19 gallons =  85.6 gallons);CO: 15 x 3 = 45 cases/pallet  (45 cases x 2.38 gallons = 107 gallons);CL: 9 x 4 = 36 cases/pallet  (36 cases x 2.38 gallons = 85.6 gallons);AP: 14 x 4 = 56 cases/pallet (56 cases x 2.38 gallons = 133.16 gallons);3P: 9 x 7 = 63 cases/pallet (63 cases x 0.594 gallons = 37.45 gallons)",true
+Wine__ChangeEvent,Type__c,"Type",picklist,"Wine;Event",true
+Wine__c,Type__c,"Type",picklist,"Wine;Event",true
+bofc__BOFCAuditHistory__ChangeEvent,bofc__Action__c,"Action",picklist,"Open_Featured_Page;Click the Button",false
+bofc__BOFCAuditHistory__ChangeEvent,bofc__Feature__c,"Feature",picklist,"Clone_Object;Clone Fields;Clone Report",false
+bofc__BOFCAuditHistory__c,bofc__Action__c,"Action",picklist,"Open_Featured_Page;Click the Button",false
+bofc__BOFCAuditHistory__c,bofc__Feature__c,"Feature",picklist,"Clone_Object;Clone Fields;Clone Report",false
+bofc__BOFCErrorLogs__ChangeEvent,bofc__Test_Picklist__c,"Test Picklist",picklist,"Test 1;Test 2",true
+bofc__BOFCErrorLogs__c,bofc__Test_Picklist__c,"Test Picklist",picklist,"Test 1;Test 2",true
+bofc__BOFCFieldsAnalyzerResult__ChangeEvent,bofc__Type__c,"Type",picklist,"anytype;base64;Boolean;Combobox;Currency;Date;DateTime;Double;Email;ID;Integer;MultiPicklist;Percent;Phone;Picklist;Reference;String;TextArea;URL;Address",false
+bofc__BOFCFieldsAnalyzerResult__c,bofc__Type__c,"Type",picklist,"anytype;base64;Boolean;Combobox;Currency;Date;DateTime;Double;Email;ID;Integer;MultiPicklist;Percent;Phone;Picklist;Reference;String;TextArea;URL;Address",false
+bofc__BOFCManageRecordType__ChangeEvent,bofc__Status__c,"Status",picklist,"Success;Error",true
+bofc__BOFCManageRecordType__c,bofc__Status__c,"Status",picklist,"Success;Error",true
+bofc__BOFCOtherthings__ChangeEvent,bofc__TestField__c,"TestField",multipicklist,"Test",false
+bofc__BOFCOtherthings__ChangeEvent,bofc__Type__c,"Type",picklist,"VR;RT",true
+bofc__BOFCOtherthings__c,bofc__TestField__c,"TestField",multipicklist,"Test",false
+bofc__BOFCOtherthings__c,bofc__Type__c,"Type",picklist,"VR;RT",true
+bofc__BOFCReportResults__ChangeEvent,bofc__Type__c,"Type",picklist,"Report Column",false
+bofc__BOFCReportResults__c,bofc__Type__c,"Type",picklist,"Report Column",false
+bofc__BOFCUserProfPerSet__ChangeEvent,bofc__Type__c,"Type",picklist,"User;Profile;PermissionSet",true
+bofc__BOFCUserProfPerSet__c,bofc__Type__c,"Type",picklist,"User;Profile;PermissionSet",true
+bofc__BOFC_Picklist_ValueSet__ChangeEvent,bofc__Type__c,"Type",picklist,"Picklist;Global Picklist",true
+bofc__BOFC_Picklist_ValueSet__c,bofc__Type__c,"Type",picklist,"Picklist;Global Picklist",true
+bofc__BOFC_Popup__ChangeEvent,bofc__Type__c,"Type",picklist,"Active;Expire;Free;Priority;AboutToExpire",true
+bofc__BOFC_Popup__ChangeEvent,bofc__Version__c,"Version",picklist,"FullVersion;FreeVersion",true
+bofc__BOFC_Popup__c,bofc__Type__c,"Type",picklist,"Active;Expire;Free;Priority;AboutToExpire",true
+bofc__BOFC_Popup__c,bofc__Version__c,"Version",picklist,"FullVersion;FreeVersion",true
+pi__AsyncRequest__ChangeEvent,pi__AsyncType__c,"AsyncType",picklist,"Default",false
+pi__AsyncRequest__c,pi__AsyncType__c,"AsyncType",picklist,"Default",false
+pi__EngageCampaignRecipient__ChangeEvent,pi__Status__c,"Status",picklist,"queued;composing;sent",false
+pi__EngageCampaignRecipient__c,pi__Status__c,"Status",picklist,"queued;composing;sent",false

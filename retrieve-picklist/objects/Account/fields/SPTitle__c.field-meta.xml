@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SPTitle__c</fullName>
+    <externalId>false</externalId>
+    <label>SPTitle</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Branch Manager</fullName>
+                <default>false</default>
+                <label>Branch Manager</label>
+            </value>
+            <value>
+                <fullName>Brand Manager</fullName>
+                <default>false</default>
+                <label>Brand Manager</label>
+            </value>
+            <value>
+                <fullName>Central Manager</fullName>
+                <default>false</default>
+                <label>Central Manager</label>
+            </value>
+            <value>
+                <fullName>Charlotte Mgr</fullName>
+                <default>false</default>
+                <label>Charlotte Mgr</label>
+            </value>
+            <value>
+                <fullName>Charlotte Off P. Mgr</fullName>
+                <default>false</default>
+                <label>Charlotte Off P. Mgr</label>
+            </value>
+            <value>
+                <fullName>Coast Manager</fullName>
+                <default>false</default>
+                <label>Coast Manager</label>
+            </value>
+            <value>
+                <fullName>Coast Off P Mgr</fullName>
+                <default>false</default>
+                <label>Coast Off P Mgr</label>
+            </value>
+            <value>
+                <fullName>Coast On P Mgr</fullName>
+                <default>false</default>
+                <label>Coast On P Mgr</label>
+            </value>
+            <value>
+                <fullName>Estates Group</fullName>
+                <default>false</default>
+                <label>Estates Group</label>
+            </value>
+            <value>
+                <fullName>Estates Group Eugene</fullName>
+                <default>false</default>
+                <label>Estates Group Eugene</label>
+            </value>
+            <value>
+                <fullName>Fine Wine Mgr</fullName>
+                <default>false</default>
+                <label>Fine Wine Mgr</label>
+            </value>
+            <value>
+                <fullName>Gen. Sales Mgr</fullName>
+                <default>false</default>
+                <label>Gen. Sales Mgr</label>
+            </value>
+            <value>
+                <fullName>General Manager</fullName>
+                <default>false</default>
+                <label>General Manager</label>
+            </value>
+            <value>
+                <fullName>Manager</fullName>
+                <default>false</default>
+                <label>Manager</label>
+            </value>
+            <value>
+                <fullName>MD Sales Mgr</fullName>
+                <default>false</default>
+                <label>MD Sales Mgr</label>
+            </value>
+            <value>
+                <fullName>Northern Manager</fullName>
+                <default>false</default>
+                <label>Northern Manager</label>
+            </value>
+            <value>
+                <fullName>On Premise VP</fullName>
+                <default>false</default>
+                <label>On Premise VP</label>
+            </value>
+            <value>
+                <fullName>President</fullName>
+                <default>false</default>
+                <label>President</label>
+            </value>
+            <value>
+                <fullName>Regional Sales Director</fullName>
+                <default>false</default>
+                <label>Regional Sales Director</label>
+            </value>
+            <value>
+                <fullName>Sales Manager</fullName>
+                <default>false</default>
+                <label>Sales Manager</label>
+            </value>
+            <value>
+                <fullName>SC/MoCo Sales Manager</fullName>
+                <default>false</default>
+                <label>SC/MoCo Sales Manager</label>
+            </value>
+            <value>
+                <fullName>Southern Manager</fullName>
+                <default>false</default>
+                <label>Southern Manager</label>
+            </value>
+            <value>
+                <fullName>Triangle Mgr</fullName>
+                <default>false</default>
+                <label>Triangle Mgr</label>
+            </value>
+            <value>
+                <fullName>Triangle Off P. Mgr</fullName>
+                <default>false</default>
+                <label>Triangle Off P. Mgr</label>
+            </value>
+            <value>
+                <fullName>Triangle On P. Mgr</fullName>
+                <default>false</default>
+                <label>Triangle On P. Mgr</label>
+            </value>
+            <value>
+                <fullName>VP</fullName>
+                <default>false</default>
+                <label>VP</label>
+            </value>
+            <value>
+                <fullName>VP of Sales</fullName>
+                <default>false</default>
+                <label>VP of Sales</label>
+            </value>
+            <value>
+                <fullName>Western Manager</fullName>
+                <default>false</default>
+                <label>Western Manager</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Club_Level__c</fullName>
+    <externalId>false</externalId>
+    <label>Club Level</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>former</fullName>
+                <default>false</default>
+                <label>former</label>
+            </value>
+            <value>
+                <fullName>keep on [so]</fullName>
+                <default>false</default>
+                <label>keep on [so]</label>
+            </value>
+            <value>
+                <fullName>keep on [ts]</fullName>
+                <default>false</default>
+                <label>keep on [ts]</label>
+            </value>
+            <value>
+                <fullName>LH</fullName>
+                <default>false</default>
+                <label>LH</label>
+            </value>
+            <value>
+                <fullName>LH/SB</fullName>
+                <default>false</default>
+                <label>LH/SB</label>
+            </value>
+            <value>
+                <fullName>no</fullName>
+                <default>false</default>
+                <label>no</label>
+            </value>
+            <value>
+                <fullName>SB</fullName>
+                <default>false</default>
+                <label>SB</label>
+            </value>
+            <value>
+                <fullName>spott on</fullName>
+                <default>false</default>
+                <label>spott on</label>
+            </value>
+            <value>
+                <fullName>top spott</fullName>
+                <default>false</default>
+                <label>top spott</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

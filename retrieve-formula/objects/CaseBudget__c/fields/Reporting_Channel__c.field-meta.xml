@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reporting_Channel__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( CONTAINS(TEXT(Channel__c), &quot;DM&quot;), 
+IF(CONTAINS(TEXT(Channel__c),&quot;Onsite&quot;), &quot;Direct - Onsite &amp; Event&quot;, &quot;Direct - Web/Other&quot;), 
+IF( TEXT(Channel__c)= &quot;D&quot;,&quot;Distributor&quot;,
+IF( TEXT(Channel__c)= &quot;R&quot;,&quot;Retail&quot;,
+IF( CONTAINS(TEXT(Channel__c), &quot;RS&quot;),&quot;Restaurant&quot;,
+IF( CONTAINS(TEXT(Channel__c), &quot;EX&quot;),&quot;Export&quot;, 
+IF( TEXT(Channel__c)= &quot;D - BTG&quot;,&quot;Distributor&quot;, TEXT(Channel__c)))))))</formula>
+    <label>Reporting Channel</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,1032 @@
+{
+  "AVSFQB__Invoices__c": {
+    "count": 9,
+    "types": {
+      "textarea": 1,
+      "string": 3,
+      "currency": 2,
+      "datetime": 1,
+      "boolean": 1,
+      "date": 1
+    }
+  },
+  "Account": {
+    "count": 166,
+    "types": {
+      "string": 94,
+      "boolean": 26,
+      "date": 6,
+      "textarea": 12,
+      "datetime": 7,
+      "email": 6,
+      "currency": 1,
+      "phone": 6,
+      "double": 7,
+      "url": 1
+    }
+  },
+  "AddressUpdate__c": {
+    "count": 14,
+    "types": {
+      "string": 10,
+      "boolean": 2,
+      "double": 2
+    }
+  },
+  "COA_Object__c": {
+    "count": 4,
+    "types": {
+      "string": 4
+    }
+  },
+  "Campaign": {
+    "count": 8,
+    "types": {
+      "string": 2,
+      "boolean": 2,
+      "double": 3,
+      "date": 1
+    }
+  },
+  "CampaignMember": {
+    "count": 1,
+    "types": {
+      "date": 1
+    }
+  },
+  "CaseBudget__c": {
+    "count": 40,
+    "types": {
+      "double": 26,
+      "string": 1,
+      "currency": 1,
+      "textarea": 12
+    }
+  },
+  "CloudingoAgent__AccountContact__c": {
+    "count": 10,
+    "types": {
+      "double": 4,
+      "textarea": 1,
+      "phone": 2,
+      "string": 2,
+      "email": 1
+    }
+  },
+  "CloudingoAgent__CldExtCfg__c": {
+    "count": 6,
+    "types": {
+      "string": 6
+    }
+  },
+  "CloudingoAgent__CldIn__c": {
+    "count": 9,
+    "types": {
+      "textarea": 6,
+      "string": 1,
+      "double": 2
+    }
+  },
+  "CloudingoAgent__Log__c": {
+    "count": 2,
+    "types": {
+      "datetime": 1,
+      "textarea": 1
+    }
+  },
+  "CloudingoAgent__POSync__c": {
+    "count": 5,
+    "types": {
+      "string": 3,
+      "boolean": 1,
+      "datetime": 1
+    }
+  },
+  "CloudingoAgent__PO__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "CloudingoAgent__SearchFilter__c": {
+    "count": 3,
+    "types": {
+      "textarea": 1,
+      "string": 2
+    }
+  },
+  "Club_level_Parameter__c": {
+    "count": 4,
+    "types": {
+      "double": 2,
+      "date": 2
+    }
+  },
+  "Contact": {
+    "count": 49,
+    "types": {
+      "boolean": 4,
+      "datetime": 5,
+      "string": 26,
+      "textarea": 6,
+      "double": 5,
+      "url": 1,
+      "date": 2
+    }
+  },
+  "Current_Allocation_SKU__c": {
+    "count": 5,
+    "types": {
+      "string": 5
+    }
+  },
+  "Customer_Allocation_Purchase__c": {
+    "count": 4,
+    "types": {
+      "double": 2,
+      "date": 1,
+      "string": 1
+    }
+  },
+  "DTC_Allocation_Transaction__c": {
+    "count": 7,
+    "types": {
+      "double": 3,
+      "string": 2,
+      "currency": 1,
+      "boolean": 1
+    }
+  },
+  "DTC_Allocation__c": {
+    "count": 7,
+    "types": {
+      "date": 2,
+      "string": 2,
+      "boolean": 3
+    }
+  },
+  "Event": {
+    "count": 15,
+    "types": {
+      "string": 12,
+      "datetime": 1,
+      "textarea": 2
+    }
+  },
+  "Individual_Allocations__c": {
+    "count": 4,
+    "types": {
+      "currency": 1,
+      "double": 1,
+      "string": 1,
+      "boolean": 1
+    }
+  },
+  "Inventory_Transaction__c": {
+    "count": 4,
+    "types": {
+      "string": 2,
+      "double": 1,
+      "date": 1
+    }
+  },
+  "Lead": {
+    "count": 41,
+    "types": {
+      "boolean": 3,
+      "datetime": 5,
+      "string": 18,
+      "textarea": 7,
+      "double": 3,
+      "url": 1,
+      "date": 4
+    }
+  },
+  "Location__c": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "LookedUpFromActivity": {
+    "count": 15,
+    "types": {
+      "string": 12,
+      "datetime": 1,
+      "textarea": 2
+    }
+  },
+  "Mogli_SMS__ApplicationSettings__c": {
+    "count": 37,
+    "types": {
+      "boolean": 22,
+      "string": 7,
+      "textarea": 2,
+      "double": 6
+    }
+  },
+  "Mogli_SMS__AsyncTaskManager__c": {
+    "count": 13,
+    "types": {
+      "textarea": 4,
+      "string": 7,
+      "boolean": 2
+    }
+  },
+  "Mogli_SMS__DefaultFieldValue__c": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "Mogli_SMS__Domain__c": {
+    "count": 6,
+    "types": {
+      "string": 4,
+      "url": 1,
+      "textarea": 1
+    }
+  },
+  "Mogli_SMS__FeatureParameterMocks__c": {
+    "count": 3,
+    "types": {
+      "double": 1,
+      "boolean": 2
+    }
+  },
+  "Mogli_SMS__FormTemplate__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "Mogli_SMS__Form__c": {
+    "count": 4,
+    "types": {
+      "boolean": 1,
+      "string": 2,
+      "textarea": 1
+    }
+  },
+  "Mogli_SMS__Gateway__c": {
+    "count": 30,
+    "types": {
+      "string": 24,
+      "double": 3,
+      "boolean": 3
+    }
+  },
+  "Mogli_SMS__Incoming_SMS__e": {
+    "count": 20,
+    "types": {
+      "boolean": 3,
+      "string": 14,
+      "textarea": 2,
+      "datetime": 1
+    }
+  },
+  "Mogli_SMS__Integrated_Object__mdt": {
+    "count": 21,
+    "types": {
+      "string": 16,
+      "double": 2,
+      "boolean": 1,
+      "textarea": 2
+    }
+  },
+  "Mogli_SMS__LatestSMSInfo__c": {
+    "count": 14,
+    "types": {
+      "string": 10,
+      "datetime": 2,
+      "boolean": 2
+    }
+  },
+  "Mogli_SMS__Log__c": {
+    "count": 6,
+    "types": {
+      "string": 3,
+      "double": 1,
+      "textarea": 2
+    }
+  },
+  "Mogli_SMS__MogliAPI_Settings__c": {
+    "count": 4,
+    "types": {
+      "url": 1,
+      "string": 3
+    }
+  },
+  "Mogli_SMS__MogliGateway_Settings__mdt": {
+    "count": 11,
+    "types": {
+      "string": 11
+    }
+  },
+  "Mogli_SMS__MogliSMS_Settings__mdt": {
+    "count": 22,
+    "types": {
+      "string": 13,
+      "boolean": 7,
+      "textarea": 2
+    }
+  },
+  "Mogli_SMS__MogliUserSettingUpdated__e": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "Mogli_SMS__Mogli_Event__c": {
+    "count": 2,
+    "types": {
+      "textarea": 1,
+      "string": 1
+    }
+  },
+  "Mogli_SMS__NotificationGatewayUserSetting__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "Mogli_SMS__Notification_Settings__c": {
+    "count": 3,
+    "types": {
+      "boolean": 3
+    }
+  },
+  "Mogli_SMS__Portal_Account_Settings__mdt": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "Mogli_SMS__PossibleAnswer__c": {
+    "count": 1,
+    "types": {
+      "textarea": 1
+    }
+  },
+  "Mogli_SMS__QuestionResponse__c": {
+    "count": 2,
+    "types": {
+      "textarea": 2
+    }
+  },
+  "Mogli_SMS__QuestionTemplate__c": {
+    "count": 6,
+    "types": {
+      "boolean": 4,
+      "textarea": 1,
+      "string": 1
+    }
+  },
+  "Mogli_SMS__Registered_Gateway__c": {
+    "count": 3,
+    "types": {
+      "string": 2,
+      "double": 1
+    }
+  },
+  "Mogli_SMS__SMS_Template__c": {
+    "count": 8,
+    "types": {
+      "string": 5,
+      "textarea": 1,
+      "boolean": 2
+    }
+  },
+  "Mogli_SMS__SMS__c": {
+    "count": 24,
+    "types": {
+      "boolean": 11,
+      "string": 6,
+      "textarea": 3,
+      "double": 2,
+      "phone": 1,
+      "datetime": 1
+    }
+  },
+  "Mogli_SMS__URL_Engagement__c": {
+    "count": 2,
+    "types": {
+      "datetime": 1,
+      "textarea": 1
+    }
+  },
+  "Mogli_SMS__URL__c": {
+    "count": 5,
+    "types": {
+      "string": 1,
+      "url": 2,
+      "boolean": 1,
+      "textarea": 1
+    }
+  },
+  "Mogli_SMS__User_Colors__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "NormalPriceTable__c": {
+    "count": 8,
+    "types": {
+      "string": 6,
+      "currency": 1,
+      "date": 1
+    }
+  },
+  "OpenActivity": {
+    "count": 15,
+    "types": {
+      "string": 12,
+      "datetime": 1,
+      "textarea": 2
+    }
+  },
+  "Opportunity": {
+    "count": 127,
+    "types": {
+      "boolean": 10,
+      "textarea": 14,
+      "string": 60,
+      "date": 14,
+      "currency": 21,
+      "datetime": 3,
+      "percent": 1,
+      "phone": 1,
+      "email": 1,
+      "time": 1,
+      "url": 1
+    }
+  },
+  "OpportunityLineItem": {
+    "count": 15,
+    "types": {
+      "string": 6,
+      "date": 1,
+      "boolean": 3,
+      "percent": 2,
+      "double": 1,
+      "currency": 2
+    }
+  },
+  "Opportunity_Payment__c": {
+    "count": 11,
+    "types": {
+      "string": 6,
+      "date": 3,
+      "boolean": 1,
+      "currency": 1
+    }
+  },
+  "Order": {
+    "count": 8,
+    "types": {
+      "double": 1,
+      "string": 1,
+      "textarea": 4,
+      "date": 2
+    }
+  },
+  "OrderItem": {
+    "count": 2,
+    "types": {
+      "double": 1,
+      "boolean": 1
+    }
+  },
+  "OrderSourceCode__c": {
+    "count": 4,
+    "types": {
+      "string": 3,
+      "boolean": 1
+    }
+  },
+  "Pricebook2": {
+    "count": 4,
+    "types": {
+      "string": 1,
+      "double": 3
+    }
+  },
+  "PricebookEntry": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "Product2": {
+    "count": 44,
+    "types": {
+      "string": 8,
+      "currency": 9,
+      "double": 17,
+      "boolean": 4,
+      "percent": 1,
+      "textarea": 3,
+      "date": 2
+    }
+  },
+  "ShipCode__c": {
+    "count": 12,
+    "types": {
+      "string": 3,
+      "boolean": 8,
+      "date": 1
+    }
+  },
+  "Sub_Item__c": {
+    "count": 2,
+    "types": {
+      "date": 1,
+      "double": 1
+    }
+  },
+  "Task": {
+    "count": 15,
+    "types": {
+      "string": 12,
+      "datetime": 1,
+      "textarea": 2
+    }
+  },
+  "User": {
+    "count": 12,
+    "types": {
+      "boolean": 1,
+      "encryptedstring": 3,
+      "string": 8
+    }
+  },
+  "Wine__c": {
+    "count": 10,
+    "types": {
+      "string": 3,
+      "double": 5,
+      "textarea": 2
+    }
+  },
+  "bofc__BOFCAuditHistoryItem__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "bofc__BOFCAuditHistory__c": {
+    "count": 1,
+    "types": {
+      "textarea": 1
+    }
+  },
+  "bofc__BOFCBulkLeadConversion__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "bofc__BOFCCertificate__c": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "bofc__BOFCCompareExport__c": {
+    "count": 4,
+    "types": {
+      "string": 4
+    }
+  },
+  "bofc__BOFCErrorLogs__c": {
+    "count": 25,
+    "types": {
+      "string": 21,
+      "textarea": 4
+    }
+  },
+  "bofc__BOFCFieldsAnalyzerPicklistResult__c": {
+    "count": 2,
+    "types": {
+      "string": 1,
+      "double": 1
+    }
+  },
+  "bofc__BOFCFieldsAnalyzerResult__c": {
+    "count": 5,
+    "types": {
+      "string": 2,
+      "double": 1,
+      "boolean": 2
+    }
+  },
+  "bofc__BOFCFieldsAnalyzer__c": {
+    "count": 9,
+    "types": {
+      "string": 4,
+      "textarea": 1,
+      "boolean": 1,
+      "datetime": 1,
+      "double": 2
+    }
+  },
+  "bofc__BOFCLayoutMatrixChildObject__c": {
+    "count": 3,
+    "types": {
+      "string": 2,
+      "textarea": 1
+    }
+  },
+  "bofc__BOFCLayoutMatrixObject__c": {
+    "count": 1,
+    "types": {
+      "textarea": 1
+    }
+  },
+  "bofc__BOFCManageRecordType__c": {
+    "count": 8,
+    "types": {
+      "string": 5,
+      "textarea": 3
+    }
+  },
+  "bofc__BOFCOBDetails__c": {
+    "count": 30,
+    "types": {
+      "string": 10,
+      "textarea": 4,
+      "boolean": 16
+    }
+  },
+  "bofc__BOFCOBFieldsDetails__c": {
+    "count": 29,
+    "types": {
+      "string": 11,
+      "textarea": 9,
+      "boolean": 5,
+      "double": 4
+    }
+  },
+  "bofc__BOFCObjectLimApex__c": {
+    "count": 24,
+    "types": {
+      "double": 22,
+      "string": 2
+    }
+  },
+  "bofc__BOFCOtherthings__c": {
+    "count": 7,
+    "types": {
+      "textarea": 3,
+      "string": 3,
+      "boolean": 1
+    }
+  },
+  "bofc__BOFCProcessBuilders__c": {
+    "count": 1,
+    "types": {
+      "textarea": 1
+    }
+  },
+  "bofc__BOFCProcessFlowAnalyser__c": {
+    "count": 12,
+    "types": {
+      "string": 9,
+      "datetime": 1,
+      "textarea": 2
+    }
+  },
+  "bofc__BOFCProfileExtract__c": {
+    "count": 15,
+    "types": {
+      "textarea": 10,
+      "boolean": 2,
+      "string": 3
+    }
+  },
+  "bofc__BOFCProfileFLSDetails__c": {
+    "count": 2,
+    "types": {
+      "textarea": 1,
+      "string": 1
+    }
+  },
+  "bofc__BOFCReportResults__c": {
+    "count": 6,
+    "types": {
+      "boolean": 1,
+      "string": 5
+    }
+  },
+  "bofc__BOFCUserProfPerSet__c": {
+    "count": 3,
+    "types": {
+      "string": 2,
+      "textarea": 1
+    }
+  },
+  "bofc__BOFCVRules__c": {
+    "count": 11,
+    "types": {
+      "string": 6,
+      "textarea": 4,
+      "boolean": 1
+    }
+  },
+  "bofc__BOFC_Object_Picklist__c": {
+    "count": 5,
+    "types": {
+      "string": 3,
+      "double": 1,
+      "textarea": 1
+    }
+  },
+  "bofc__BOFC_Picklist_ValueSet_Item__c": {
+    "count": 4,
+    "types": {
+      "boolean": 2,
+      "string": 2
+    }
+  },
+  "bofc__BOFC_Picklist_ValueSet__c": {
+    "count": 6,
+    "types": {
+      "boolean": 1,
+      "string": 4,
+      "textarea": 1
+    }
+  },
+  "bofc__BOFC_Popup__c": {
+    "count": 4,
+    "types": {
+      "url": 2,
+      "boolean": 2
+    }
+  },
+  "bofc__Login_Details__c": {
+    "count": 8,
+    "types": {
+      "boolean": 2,
+      "string": 6
+    }
+  },
+  "bofc__Manage_Org_Info_MDT__mdt": {
+    "count": 4,
+    "types": {
+      "string": 4
+    }
+  },
+  "diplopia__App_Config__mdt": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "diplopia__Skip_Related_Object__c": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "pi__AsyncRequest_Settings__c": {
+    "count": 4,
+    "types": {
+      "boolean": 1,
+      "datetime": 2,
+      "string": 1
+    }
+  },
+  "pi__AsyncRequest__c": {
+    "count": 4,
+    "types": {
+      "textarea": 1,
+      "double": 1,
+      "string": 1,
+      "datetime": 1
+    }
+  },
+  "pi__Category_Contact_Score__c": {
+    "count": 2,
+    "types": {
+      "string": 1,
+      "double": 1
+    }
+  },
+  "pi__Category_Lead_Score__c": {
+    "count": 2,
+    "types": {
+      "string": 1,
+      "double": 1
+    }
+  },
+  "pi__Demo_Settings__c": {
+    "count": 1,
+    "types": {
+      "textarea": 1
+    }
+  },
+  "pi__LDFilter__c": {
+    "count": 10,
+    "types": {
+      "boolean": 3,
+      "string": 5,
+      "textarea": 2
+    }
+  },
+  "pi__ObjectChangeLog__c": {
+    "count": 6,
+    "types": {
+      "string": 4,
+      "double": 2
+    }
+  },
+  "pi__PardotTask__c": {
+    "count": 5,
+    "types": {
+      "textarea": 2,
+      "string": 3
+    }
+  },
+  "pi__Pardot_Scoring_Category__c": {
+    "count": 3,
+    "types": {
+      "string": 3
+    }
+  },
+  "pi__Partner_Settings__c": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "pi__Trigger_Settings__c": {
+    "count": 2,
+    "types": {
+      "boolean": 2
+    }
+  },
+  "rtblBtlSize__c": {
+    "count": 5,
+    "types": {
+      "double": 2,
+      "string": 2,
+      "date": 1
+    }
+  },
+  "rtblCountry__c": {
+    "count": 1,
+    "types": {
+      "string": 1
+    }
+  },
+  "rtblCustPriority__c": {
+    "count": 4,
+    "types": {
+      "string": 2,
+      "date": 1,
+      "double": 1
+    }
+  },
+  "rtblCustTypes__c": {
+    "count": 19,
+    "types": {
+      "boolean": 13,
+      "date": 1,
+      "string": 5
+    }
+  },
+  "rtblCustomerPrice__c": {
+    "count": 8,
+    "types": {
+      "string": 4,
+      "date": 1,
+      "boolean": 1,
+      "double": 2
+    }
+  },
+  "rtblDistributorPrice__c": {
+    "count": 6,
+    "types": {
+      "double": 4,
+      "string": 1,
+      "date": 1
+    }
+  },
+  "rtblNewVineOrderType__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "rtblOOS_Region__c": {
+    "count": 3,
+    "types": {
+      "string": 3
+    }
+  },
+  "rtblOfferDescription__c": {
+    "count": 5,
+    "types": {
+      "string": 2,
+      "double": 2,
+      "boolean": 1
+    }
+  },
+  "rtblPmtType__c": {
+    "count": 4,
+    "types": {
+      "string": 1,
+      "boolean": 1,
+      "date": 1,
+      "double": 1
+    }
+  },
+  "rtblReferralCategory__c": {
+    "count": 2,
+    "types": {
+      "string": 1,
+      "double": 1
+    }
+  },
+  "rtblShipCode__c": {
+    "count": 13,
+    "types": {
+      "string": 3,
+      "boolean": 8,
+      "double": 1,
+      "date": 1
+    }
+  },
+  "rtblSpottswoodeContact__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "rtblState__c": {
+    "count": 8,
+    "types": {
+      "double": 2,
+      "boolean": 4,
+      "string": 2
+    }
+  },
+  "rtblTerm__c": {
+    "count": 5,
+    "types": {
+      "string": 1,
+      "date": 1,
+      "boolean": 1,
+      "double": 2
+    }
+  },
+  "rtblTerritory__c": {
+    "count": 2,
+    "types": {
+      "boolean": 1,
+      "string": 1
+    }
+  },
+  "rtblUnit__c": {
+    "count": 5,
+    "types": {
+      "date": 1,
+      "boolean": 1,
+      "double": 2,
+      "string": 1
+    }
+  },
+  "rtblWarehouse__c": {
+    "count": 3,
+    "types": {
+      "double": 1,
+      "string": 2
+    }
+  },
+  "rtblWineServiceCarrier__c": {
+    "count": 2,
+    "types": {
+      "string": 2
+    }
+  },
+  "tblCustomers_Personnel__c": {
+    "count": 11,
+    "types": {
+      "string": 5,
+      "date": 2,
+      "double": 2,
+      "email": 1,
+      "phone": 1
+    }
+  },
+  "visit_event__c": {
+    "count": 8,
+    "types": {
+      "string": 5,
+      "time": 1,
+      "date": 1,
+      "datetime": 1
+    }
+  }
+}

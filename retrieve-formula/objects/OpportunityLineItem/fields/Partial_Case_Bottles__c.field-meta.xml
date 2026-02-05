@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partial_Case_Bottles__c</fullName>
+    <externalId>false</externalId>
+    <formula>MCEILING(  (Quantity - MFLOOR(Quantity)  ) * PricebookEntry.Product2.Bottles_Per_Case__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Partial Case Bottles</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

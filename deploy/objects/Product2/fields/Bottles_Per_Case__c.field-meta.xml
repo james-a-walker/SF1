@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bottles_Per_Case__c</fullName>
+    <label>Bottles Per Unit</label>
+    <type>Number</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>API name is still Bottles Per Case.  Ask Paul Hoffman about interpreting.  Basically we are using this field to calculate 9L equivalence.</inlineHelpText>
+    <precision>2</precision>
+    <scale>0</scale>
+    <required>true</required>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>June_Note__c</fullName>
+    <label>June Note</label>
+    <type>LongTextArea</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <length>32768</length>
+    <visibleLines>3</visibleLines>
+    <required>false</required>
+</CustomField>

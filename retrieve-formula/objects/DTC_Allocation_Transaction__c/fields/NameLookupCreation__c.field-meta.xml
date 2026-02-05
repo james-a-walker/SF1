@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NameLookupCreation__c</fullName>
+    <externalId>false</externalId>
+    <formula>Account__r.LastName &amp;&quot; &quot;&amp; DTC_Allocation__r.Offer_Year__c &amp;&quot; &quot;&amp; Smart_Product__r.Name &amp;&quot; &quot;&amp;TRIM(RIGHT(Id,4))</formula>
+    <label>NameLookupCreation</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

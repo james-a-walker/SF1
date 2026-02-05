@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Comments__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Select reason for status change.</inlineHelpText>
+    <label>Comments</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Below Purchase Requirement</fullName>
+                <default>false</default>
+                <label>Below Purchase Requirement</label>
+            </value>
+            <value>
+                <fullName>Switched To Another Allocation</fullName>
+                <default>false</default>
+                <label>Switched To Another Allocation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

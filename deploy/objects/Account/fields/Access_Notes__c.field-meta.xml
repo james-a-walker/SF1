@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Access_Notes__c</fullName>
+    <label>Access Notes</label>
+    <type>LongTextArea</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <length>600</length>
+    <visibleLines>3</visibleLines>
+    <required>false</required>
+</CustomField>

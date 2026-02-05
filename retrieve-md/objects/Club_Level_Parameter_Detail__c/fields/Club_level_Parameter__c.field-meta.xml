@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Club_level_Parameter__c</fullName>
+    <externalId>false</externalId>
+    <label>Club level Parameter</label>
+    <referenceTo>Club_level_Parameter__c</referenceTo>
+    <relationshipLabel>Club Level Parameter Details</relationshipLabel>
+    <relationshipName>Club_Level_Parameter_Details</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

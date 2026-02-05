@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mismatched__c</fullName>
+    <externalId>false</externalId>
+    <formula>DTC_Allocation__r.Account__c  &lt;&gt;  Account.Id</formula>
+    <label>Mismatched</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

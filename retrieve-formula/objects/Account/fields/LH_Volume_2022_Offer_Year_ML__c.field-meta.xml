@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LH_Volume_2022_Offer_Year_ML__c</fullName>
+    <externalId>false</externalId>
+    <label>LH Volume 2022 Offer Year (ML)</label>
+    <summarizedField>Opportunity.LH_Total_ML__c</summarizedField>
+    <summaryFilterItems>
+        <field>Opportunity.Offer_Year__c</field>
+        <operation>equals</operation>
+        <value>2022</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Opportunity.AccountId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

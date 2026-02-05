@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CA_CRV_Total__c</fullName>
+    <externalId>false</externalId>
+    <label>CA CRV Total (WH)</label>
+    <summarizedField>OpportunityLineItem.Extended_Price__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.ListPrice</field>
+        <operation>equals</operation>
+        <value>.10</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

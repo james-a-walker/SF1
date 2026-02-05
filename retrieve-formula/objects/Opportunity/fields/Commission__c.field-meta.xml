@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commission__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( YEAR(DATEVALUE(CreatedDate))&lt;2024, 
+(IF(Broker__c =&quot;TNWM&quot; ,   
+IF( Customer_Type__c=&quot;R&quot; , 0.06*(Sum_of_Extended_Price__c-CA_CRV_Total__c) ,  
+IF(Customer_Type__c=&quot;RS&quot;, 0.08*(Sum_of_Extended_Price__c-CA_CRV_Total__c), 0) ) , 
+IF(Broker__c =&quot;PMDL&quot;, 0.13*(Sum_of_Extended_Price__c-CA_CRV_Total__c),  
+IF( Broker__c =&quot;RK&quot;, 0.05*(Sum_of_Extended_Price__c-CA_CRV_Total__c),  
+IF(Broker__c =&quot;RK/WV&quot;, 0.05*(Sum_of_Extended_Price__c-CA_CRV_Total__c), 0) ) ) )),
+
+(IF(Broker__c =&quot;TNWM&quot; ,   
+IF( Customer_Type__c=&quot;R&quot; , 0.11*(Sum_of_Extended_Price__c-CA_CRV_Total__c) ,  
+IF(Customer_Type__c=&quot;RS&quot;, 0.15*(Sum_of_Extended_Price__c-CA_CRV_Total__c), 0) ) , 
+IF(Broker__c =&quot;PMDL&quot;, (IF(DATEVALUE(CreatedDate)&lt;DATE(2024,10,01),0.13*(Sum_of_Extended_Price__c-CA_CRV_Total__c),0.16*(Sum_of_Extended_Price__c-CA_CRV_Total__c))),  
+IF( Broker__c =&quot;RK&quot;, 0.00*(Sum_of_Extended_Price__c-CA_CRV_Total__c),  
+IF(Broker__c =&quot;RK/WV&quot;, 0.05*(Sum_of_Extended_Price__c-CA_CRV_Total__c), 0) ) ) )))</formula>
+    <label>Commission</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

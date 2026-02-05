@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Budget__c</fullName>
+    <externalId>false</externalId>
+    <formula>Jan_Budget__c + Feb_Budget__c + Mar_Budget__c + Apr_Budget__c + May_Budget__c + Jun_Budget__c + Jul_Budget__c + Aug_Budget__c + Sep_Budget__c + Oct_Budget__c + Nov_Budget__c + Dec_Budget__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total ($) Budget</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

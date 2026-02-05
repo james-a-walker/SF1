@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Term__c</fullName>
+    <externalId>false</externalId>
+    <label>Term</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>$150 NOW, BAL 60 DAYS</fullName>
+                <default>false</default>
+                <label>$150 NOW, BAL 60 DAYS</label>
+            </value>
+            <value>
+                <fullName>30 DAYS</fullName>
+                <default>false</default>
+                <label>30 DAYS</label>
+            </value>
+            <value>
+                <fullName>35 BUSINESS DAYS</fullName>
+                <default>false</default>
+                <label>35 BUSINESS DAYS</label>
+            </value>
+            <value>
+                <fullName>50% OF WHOLESALE</fullName>
+                <default>false</default>
+                <label>50% OF WHOLESALE</label>
+            </value>
+            <value>
+                <fullName>7.25% TAX DUE 30 DAYS</fullName>
+                <default>false</default>
+                <label>7.25% TAX DUE 30 DAYS</label>
+            </value>
+            <value>
+                <fullName>ADJ FOR LIBRARY USE</fullName>
+                <default>false</default>
+                <label>ADJ FOR LIBRARY USE</label>
+            </value>
+            <value>
+                <fullName>ADJUSTMENT</fullName>
+                <default>false</default>
+                <label>ADJUSTMENT</label>
+            </value>
+            <value>
+                <fullName>ADJUST PROMO</fullName>
+                <default>false</default>
+                <label>ADJUST PROMO</label>
+            </value>
+            <value>
+                <fullName>ADJUST PROMO ACCOUNT</fullName>
+                <default>false</default>
+                <label>ADJUST PROMO ACCOUNT</label>
+            </value>
+            <value>
+                <fullName>AJDUSTMENT TO 7665</fullName>
+                <default>false</default>
+                <label>AJDUSTMENT TO 7665</label>
+            </value>
+            <value>
+                <fullName>BALANCE DUE</fullName>
+                <default>false</default>
+                <label>BALANCE DUE</label>
+            </value>
+            <value>
+                <fullName>C.O.D.</fullName>
+                <default>false</default>
+                <label>C.O.D.</label>
+            </value>
+            <value>
+                <fullName>CABERNET SAUV. 1987</fullName>
+                <default>false</default>
+                <label>CABERNET SAUV. 1987</label>
+            </value>
+            <value>
+                <fullName>CHECK RETURNED</fullName>
+                <default>false</default>
+                <label>CHECK RETURNED</label>
+            </value>
+            <value>
+                <fullName>COD</fullName>
+                <default>false</default>
+                <label>COD</label>
+            </value>
+            <value>
+                <fullName>CREDIT</fullName>
+                <default>false</default>
+                <label>CREDIT</label>
+            </value>
+            <value>
+                <fullName>CREDIT ADJUSTMENT</fullName>
+                <default>false</default>
+                <label>CREDIT ADJUSTMENT</label>
+            </value>
+            <value>
+                <fullName>CREDIT CARD PAYMENT</fullName>
+                <default>false</default>
+                <label>CREDIT CARD PAYMENT</label>
+            </value>
+            <value>
+                <fullName>CREDIT CARD REJECTED</fullName>
+                <default>false</default>
+                <label>CREDIT CARD REJECTED</label>
+            </value>
+            <value>
+                <fullName>CREDIT MEMO</fullName>
+                <default>false</default>
+                <label>CREDIT MEMO</label>
+            </value>
+            <value>
+                <fullName>CREDIT MEMO/BAL DUE</fullName>
+                <default>false</default>
+                <label>CREDIT MEMO/BAL DUE</label>
+            </value>
+            <value>
+                <fullName>CREDIT MEMO/NET 30</fullName>
+                <default>false</default>
+                <label>CREDIT MEMO/NET 30</label>
+            </value>
+            <value>
+                <fullName>CREDIT MEMO-ADJUST</fullName>
+                <default>false</default>
+                <label>CREDIT MEMO-ADJUST</label>
+            </value>
+            <value>
+                <fullName>CREDIT MEMO FOR TRADE</fullName>
+                <default>false</default>
+                <label>CREDIT MEMO FOR TRADE</label>
+            </value>
+            <value>
+                <fullName>CREDIT ON ACCOUNT</fullName>
+                <default>false</default>
+                <label>CREDIT ON ACCOUNT</label>
+            </value>
+            <value>
+                <fullName>CREDIT ON INVOICE</fullName>
+                <default>false</default>
+                <label>CREDIT ON INVOICE</label>
+            </value>
+            <value>
+                <fullName>DEBIT MEMO</fullName>
+                <default>false</default>
+                <label>DEBIT MEMO</label>
+            </value>
+            <value>
+                <fullName>DUE BY SEPT. 1ST</fullName>
+                <default>false</default>
+                <label>DUE BY SEPT. 1ST</label>
+            </value>
+            <value>
+                <fullName>DUE JAN. 15, 1993</fullName>
+                <default>false</default>
+                <label>DUE JAN. 15, 1993</label>
+            </value>
+            <value>
+                <fullName>EVENT USE</fullName>
+                <default>false</default>
+                <label>EVENT USE</label>
+            </value>
+            <value>
+                <fullName>EXCHANGE FOR INVOICE</fullName>
+                <default>false</default>
+                <label>EXCHANGE FOR INVOICE</label>
+            </value>
+            <value>
+                <fullName>EXTRA CHARGE</fullName>
+                <default>false</default>
+                <label>EXTRA CHARGE</label>
+            </value>
+            <value>
+                <fullName>FOOD AND WINE GALA</fullName>
+                <default>false</default>
+                <label>FOOD AND WINE GALA</label>
+            </value>
+            <value>
+                <fullName>FOR CAFE MAX</fullName>
+                <default>false</default>
+                <label>FOR CAFE MAX</label>
+            </value>
+            <value>
+                <fullName>FOR TOM STEVENS- OR</fullName>
+                <default>false</default>
+                <label>FOR TOM STEVENS- OR</label>
+            </value>
+            <value>
+                <fullName>FOR WENTE BROS DINNER</fullName>
+                <default>false</default>
+                <label>FOR WENTE BROS DINNER</label>
+            </value>
+            <value>
+                <fullName>FREE OF CHARGE</fullName>
+                <default>false</default>
+                <label>FREE OF CHARGE</label>
+            </value>
+            <value>
+                <fullName>FUTURES - DUE MAY 1</fullName>
+                <default>false</default>
+                <label>FUTURES - DUE MAY 1</label>
+            </value>
+            <value>
+                <fullName>FUTURES - DUE MAY 1st</fullName>
+                <default>false</default>
+                <label>FUTURES - DUE MAY 1st</label>
+            </value>
+            <value>
+                <fullName>HANDLING CHARGE DUE</fullName>
+                <default>false</default>
+                <label>HANDLING CHARGE DUE</label>
+            </value>
+            <value>
+                <fullName>HOLD FOR PAYMENT DUE</fullName>
+                <default>false</default>
+                <label>HOLD FOR PAYMENT DUE</label>
+            </value>
+            <value>
+                <fullName>INTEREST CHARGE</fullName>
+                <default>false</default>
+                <label>INTEREST CHARGE</label>
+            </value>
+            <value>
+                <fullName>INTERNAL CREDIT MEMO</fullName>
+                <default>false</default>
+                <label>INTERNAL CREDIT MEMO</label>
+            </value>
+            <value>
+                <fullName>LIBRARY ADJUSTMENT</fullName>
+                <default>false</default>
+                <label>LIBRARY ADJUSTMENT</label>
+            </value>
+            <value>
+                <fullName>LIBRARY USE</fullName>
+                <default>false</default>
+                <label>LIBRARY USE</label>
+            </value>
+            <value>
+                <fullName>LIBRARY USE ADJUSTMNT</fullName>
+                <default>false</default>
+                <label>LIBRARY USE ADJUSTMNT</label>
+            </value>
+            <value>
+                <fullName>LIBRARY USED</fullName>
+                <default>false</default>
+                <label>LIBRARY USED</label>
+            </value>
+            <value>
+                <fullName>LOSS REPLACEMENT</fullName>
+                <default>false</default>
+                <label>LOSS REPLACEMENT</label>
+            </value>
+            <value>
+                <fullName>LOST ITEM</fullName>
+                <default>false</default>
+                <label>LOST ITEM</label>
+            </value>
+            <value>
+                <fullName>LOST SHIPMENT</fullName>
+                <default>false</default>
+                <label>LOST SHIPMENT</label>
+            </value>
+            <value>
+                <fullName>NET 15</fullName>
+                <default>false</default>
+                <label>NET 15</label>
+            </value>
+            <value>
+                <fullName>NET 15 DAYS</fullName>
+                <default>false</default>
+                <label>NET 15 DAYS</label>
+            </value>
+            <value>
+                <fullName>NET 30</fullName>
+                <default>false</default>
+                <label>NET 30</label>
+            </value>
+            <value>
+                <fullName>NET 30 DAYS</fullName>
+                <default>false</default>
+                <label>NET 30 DAYS</label>
+            </value>
+            <value>
+                <fullName>NET 45</fullName>
+                <default>false</default>
+                <label>NET 45</label>
+            </value>
+            <value>
+                <fullName>NET 45 DAYS</fullName>
+                <default>false</default>
+                <label>NET 45 DAYS</label>
+            </value>
+            <value>
+                <fullName>NET 60</fullName>
+                <default>false</default>
+                <label>NET 60</label>
+            </value>
+            <value>
+                <fullName>NET 60 DAYS</fullName>
+                <default>false</default>
+                <label>NET 60 DAYS</label>
+            </value>
+            <value>
+                <fullName>NET 90 DAYS</fullName>
+                <default>false</default>
+                <label>NET 90 DAYS</label>
+            </value>
+            <value>
+                <fullName>NET DUE 5/30/93</fullName>
+                <default>false</default>
+                <label>NET DUE 5/30/93</label>
+            </value>
+            <value>
+                <fullName>NET DUE PRIOR TO SHIP</fullName>
+                <default>false</default>
+                <label>NET DUE PRIOR TO SHIP</label>
+            </value>
+            <value>
+                <fullName>NET PRIOR TO SHIPPING</fullName>
+                <default>false</default>
+                <label>NET PRIOR TO SHIPPING</label>
+            </value>
+            <value>
+                <fullName>NO CHARGE</fullName>
+                <default>false</default>
+                <label>NO CHARGE</label>
+            </value>
+            <value>
+                <fullName>PAID</fullName>
+                <default>false</default>
+                <label>PAID</label>
+            </value>
+            <value>
+                <fullName>PAID BY CREDIT CARD</fullName>
+                <default>false</default>
+                <label>PAID BY CREDIT CARD</label>
+            </value>
+            <value>
+                <fullName>PAID IN FULL</fullName>
+                <default>false</default>
+                <label>PAID IN FULL</label>
+            </value>
+            <value>
+                <fullName>PAID UPON PICKUP</fullName>
+                <default>false</default>
+                <label>PAID UPON PICKUP</label>
+            </value>
+            <value>
+                <fullName>PARTIAL PAYMENT REC&apos;D</fullName>
+                <default>false</default>
+                <label>PARTIAL PAYMENT REC&apos;D</label>
+            </value>
+            <value>
+                <fullName>PARTIAL PAYMENT RECD</fullName>
+                <default>false</default>
+                <label>PARTIAL PAYMENT RECD</label>
+            </value>
+            <value>
+                <fullName>Payable on Receipt</fullName>
+                <default>false</default>
+                <label>Payable on Receipt</label>
+            </value>
+            <value>
+                <fullName>PAYABLE UPON RECEIPT</fullName>
+                <default>false</default>
+                <label>PAYABLE UPON RECEIPT</label>
+            </value>
+            <value>
+                <fullName>PAYEMENT RECEIVED</fullName>
+                <default>false</default>
+                <label>PAYEMENT RECEIVED</label>
+            </value>
+            <value>
+                <fullName>PAYMENT APPLIED</fullName>
+                <default>false</default>
+                <label>PAYMENT APPLIED</label>
+            </value>
+            <value>
+                <fullName>PAYMENT BY CREDIT CRD</fullName>
+                <default>false</default>
+                <label>PAYMENT BY CREDIT CRD</label>
+            </value>
+            <value>
+                <fullName>PAYMENT DEFERRED</fullName>
+                <default>false</default>
+                <label>PAYMENT DEFERRED</label>
+            </value>
+            <value>
+                <fullName>PAYMENT DUE AT PICKUP</fullName>
+                <default>false</default>
+                <label>PAYMENT DUE AT PICKUP</label>
+            </value>
+            <value>
+                <fullName>PAYMENT DUE ON PICKUP</fullName>
+                <default>false</default>
+                <label>PAYMENT DUE ON PICKUP</label>
+            </value>
+            <value>
+                <fullName>PAYMENT RECEIVED</fullName>
+                <default>false</default>
+                <label>PAYMENT RECEIVED</label>
+            </value>
+            <value>
+                <fullName>PAYMENT RECEIVED0</fullName>
+                <default>false</default>
+                <label>PAYMENT RECEIVED0</label>
+            </value>
+            <value>
+                <fullName>PAYMENT UPON PICKUP</fullName>
+                <default>false</default>
+                <label>PAYMENT UPON PICKUP</label>
+            </value>
+            <value>
+                <fullName>PAY PRIOR TO SHIPPING</fullName>
+                <default>false</default>
+                <label>PAY PRIOR TO SHIPPING</label>
+            </value>
+            <value>
+                <fullName>PAY UPON DELIVERY</fullName>
+                <default>false</default>
+                <label>PAY UPON DELIVERY</label>
+            </value>
+            <value>
+                <fullName>PAY UPON PICKUP</fullName>
+                <default>false</default>
+                <label>PAY UPON PICKUP</label>
+            </value>
+            <value>
+                <fullName>PAY UPON PICK-UP</fullName>
+                <default>false</default>
+                <label>PAY UPON PICK-UP</label>
+            </value>
+            <value>
+                <fullName>PLEASE VERIFY CC #</fullName>
+                <default>false</default>
+                <label>PLEASE VERIFY CC #</label>
+            </value>
+            <value>
+                <fullName>PRE-PAID</fullName>
+                <default>false</default>
+                <label>PRE-PAID</label>
+            </value>
+            <value>
+                <fullName>PREPAID - PAYMT RECD</fullName>
+                <default>false</default>
+                <label>PREPAID - PAYMT RECD</label>
+            </value>
+            <value>
+                <fullName>PREPAID - RECEIVED</fullName>
+                <default>false</default>
+                <label>PREPAID - RECEIVED</label>
+            </value>
+            <value>
+                <fullName>PREPAY</fullName>
+                <default>false</default>
+                <label>PREPAY</label>
+            </value>
+            <value>
+                <fullName>PRE PAY</fullName>
+                <default>false</default>
+                <label>PRE PAY</label>
+            </value>
+            <value>
+                <fullName>PRE-PAY</fullName>
+                <default>false</default>
+                <label>PRE-PAY</label>
+            </value>
+            <value>
+                <fullName>PREPAYMENT REQUIRED</fullName>
+                <default>false</default>
+                <label>PREPAYMENT REQUIRED</label>
+            </value>
+            <value>
+                <fullName>PROMO ADJUSTMENT</fullName>
+                <default>false</default>
+                <label>PROMO ADJUSTMENT</label>
+            </value>
+            <value>
+                <fullName>PROMO CREDIT-NOT USED</fullName>
+                <default>false</default>
+                <label>PROMO CREDIT-NOT USED</label>
+            </value>
+            <value>
+                <fullName>PROMOTIONAL USE</fullName>
+                <default>false</default>
+                <label>PROMOTIONAL USE</label>
+            </value>
+            <value>
+                <fullName>PROMOTION USE</fullName>
+                <default>false</default>
+                <label>PROMOTION USE</label>
+            </value>
+            <value>
+                <fullName>PROMO USE OF LIB WINE</fullName>
+                <default>false</default>
+                <label>PROMO USE OF LIB WINE</label>
+            </value>
+            <value>
+                <fullName>SALES TAX ONLY</fullName>
+                <default>false</default>
+                <label>SALES TAX ONLY</label>
+            </value>
+            <value>
+                <fullName>SHIPPING COST DUE</fullName>
+                <default>false</default>
+                <label>SHIPPING COST DUE</label>
+            </value>
+            <value>
+                <fullName>SHIP UPON PAYMENT</fullName>
+                <default>false</default>
+                <label>SHIP UPON PAYMENT</label>
+            </value>
+            <value>
+                <fullName>SINGER &amp; FOY TASTING</fullName>
+                <default>false</default>
+                <label>SINGER &amp; FOY TASTING</label>
+            </value>
+            <value>
+                <fullName>SOLD TO BILL FISHER</fullName>
+                <default>false</default>
+                <label>SOLD TO BILL FISHER</label>
+            </value>
+            <value>
+                <fullName>SOLD TO DIRECT IMPORT</fullName>
+                <default>false</default>
+                <label>SOLD TO DIRECT IMPORT</label>
+            </value>
+            <value>
+                <fullName>SOLD TO RUSTY STAUB</fullName>
+                <default>false</default>
+                <label>SOLD TO RUSTY STAUB</label>
+            </value>
+            <value>
+                <fullName>SOLD TO SEEGUL #8083</fullName>
+                <default>false</default>
+                <label>SOLD TO SEEGUL #8083</label>
+            </value>
+            <value>
+                <fullName>THIS INV VOIDED</fullName>
+                <default>false</default>
+                <label>THIS INV VOIDED</label>
+            </value>
+            <value>
+                <fullName>TRADE</fullName>
+                <default>false</default>
+                <label>TRADE</label>
+            </value>
+            <value>
+                <fullName>TRADE TO BOB LARKIN</fullName>
+                <default>false</default>
+                <label>TRADE TO BOB LARKIN</label>
+            </value>
+            <value>
+                <fullName>UPS TO REPLACE LOSS</fullName>
+                <default>false</default>
+                <label>UPS TO REPLACE LOSS</label>
+            </value>
+            <value>
+                <fullName>USED FOR CA CLUB LNCH</fullName>
+                <default>false</default>
+                <label>USED FOR CA CLUB LNCH</label>
+            </value>
+            <value>
+                <fullName>USED FOR FIVE FEET</fullName>
+                <default>false</default>
+                <label>USED FOR FIVE FEET</label>
+            </value>
+            <value>
+                <fullName>USE OF LIBRARY WINE</fullName>
+                <default>false</default>
+                <label>USE OF LIBRARY WINE</label>
+            </value>
+            <value>
+                <fullName>WENTE BROS DINNER</fullName>
+                <default>false</default>
+                <label>WENTE BROS DINNER</label>
+            </value>
+            <value>
+                <fullName>WILL CALL TO SHIP</fullName>
+                <default>false</default>
+                <label>WILL CALL TO SHIP</label>
+            </value>
+            <value>
+                <fullName>WILL PAY AT PICKUP</fullName>
+                <default>false</default>
+                <label>WILL PAY AT PICKUP</label>
+            </value>
+            <value>
+                <fullName>WILL PAY ON DELIVERY</fullName>
+                <default>false</default>
+                <label>WILL PAY ON DELIVERY</label>
+            </value>
+            <value>
+                <fullName>WILL PAY UPON PICKUP</fullName>
+                <default>false</default>
+                <label>WILL PAY UPON PICKUP</label>
+            </value>
+            <value>
+                <fullName>WINE EXP &amp; CHEFS/HELL</fullName>
+                <default>false</default>
+                <label>WINE EXP &amp; CHEFS/HELL</label>
+            </value>
+            <value>
+                <fullName>WINE EXPERIENCE, ETC.</fullName>
+                <default>false</default>
+                <label>WINE EXPERIENCE, ETC.</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

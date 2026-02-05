@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tot_750ml_Bottles_Unallocated_DTC__c</fullName>
+    <externalId>false</externalId>
+    <formula>Total_750ml_Bottles_Produced__c -  Total_750ml_Bottles_Allocated_Wholesale__c -  Total_750ml_Bottles_Allocated_DTC__c -  Tot_750ml_Bottles_Unallocated_Wholesale__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Tot 750ml Bottles Unallocated DTC</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

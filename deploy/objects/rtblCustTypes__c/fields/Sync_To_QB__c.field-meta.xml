@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sync_To_QB__c</fullName>
+    <label>Sync To QB</label>
+    <type>Checkbox</type>
+    <defaultValue>false</defaultValue>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Used by DB Sync to determine which customer type orders are synced to Quickbooks.</inlineHelpText>
+</CustomField>

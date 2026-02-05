@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Transaction_Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Transaction Type</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Add Inventory</fullName>
+                <default>false</default>
+                <label>Add Inventory</label>
+            </value>
+            <value>
+                <fullName>Transfer From</fullName>
+                <default>false</default>
+                <label>Transfer From</label>
+            </value>
+            <value>
+                <fullName>Transfer To</fullName>
+                <default>false</default>
+                <label>Transfer To</label>
+            </value>
+            <value>
+                <fullName>Shipped</fullName>
+                <default>false</default>
+                <label>Shipped</label>
+            </value>
+            <value>
+                <fullName>Shrinkage</fullName>
+                <default>false</default>
+                <label>Shrinkage</label>
+            </value>
+            <value>
+                <fullName>Adjustment Increase</fullName>
+                <default>false</default>
+                <label>Adjustment Increase</label>
+            </value>
+            <value>
+                <fullName>Adjustment Decrease</fullName>
+                <default>false</default>
+                <label>Adjustment Decrease</label>
+            </value>
+            <value>
+                <fullName>Ordered</fullName>
+                <default>false</default>
+                <label>Ordered</label>
+            </value>
+            <value>
+                <fullName>Return To Inventory</fullName>
+                <default>false</default>
+                <label>Return To Inventory</label>
+            </value>
+            <value>
+                <fullName>Decrease Ship Quantity</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Decrease Ship Quantity</label>
+            </value>
+            <value>
+                <fullName>Increase Ship Quantity</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Increase Ship Quantity</label>
+            </value>
+            <value>
+                <fullName>Order Line Decrease</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Order Line Decrease</label>
+            </value>
+            <value>
+                <fullName>Order Line Increase</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Order Line Increase</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

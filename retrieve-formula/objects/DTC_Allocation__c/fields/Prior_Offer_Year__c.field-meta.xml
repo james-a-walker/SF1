@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prior_Offer_Year__c</fullName>
+    <externalId>false</externalId>
+    <formula>AND((TODAY() - 365 &gt;= Beginning_Date__c), (TODAY() - 365&lt;= End_Date2__c))</formula>
+    <label>Prior Offer Year</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

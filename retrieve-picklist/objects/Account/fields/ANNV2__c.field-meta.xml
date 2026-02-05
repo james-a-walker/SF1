@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ANNV2__c</fullName>
+    <externalId>false</externalId>
+    <label>ANNV2</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>N</fullName>
+                <default>false</default>
+                <label>N</label>
+            </value>
+            <value>
+                <fullName>Mol</fullName>
+                <default>false</default>
+                <label>Mol</label>
+            </value>
+            <value>
+                <fullName>Sam</fullName>
+                <default>false</default>
+                <label>Sam</label>
+            </value>
+            <value>
+                <fullName>Yia</fullName>
+                <default>false</default>
+                <label>Yia</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

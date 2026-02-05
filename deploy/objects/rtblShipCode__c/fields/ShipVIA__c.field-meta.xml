@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ShipVIA__c</fullName>
+    <label>ShipVIA</label>
+    <type>Text</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <length>255</length>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

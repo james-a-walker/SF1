@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fiscal_Spend_2023__c</fullName>
+    <externalId>false</externalId>
+    <label>Fiscal Spend 2023</label>
+    <summarizedField>Opportunity.Sum_of_Extended_Price__c</summarizedField>
+    <summaryFilterItems>
+        <field>Opportunity.Close_Year__c</field>
+        <operation>equals</operation>
+        <value>2023</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Opportunity.AccountId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

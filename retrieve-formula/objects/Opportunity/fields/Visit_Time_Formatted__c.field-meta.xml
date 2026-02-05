@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Time_Formatted__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISBLANK(
+
+ Visit_Time__c 
+
+), 
+
+IF( OR(
+Visit_Date_Time__c&lt; DATETIMEVALUE(DATE(YEAR(DATEVALUE(Visit_Date_Time__c)),3,14)
+-(WEEKDAY(DATE(YEAR(DATEVALUE(Visit_Date_Time__c)),3,14))-1))+10/24, /*If the date/time is before the second Sunday in March (end of wintertime)*/
+Visit_Date_Time__c&gt;= DATETIMEVALUE(DATE(YEAR(DATEVALUE(Visit_Date_Time__c)),11,7)
+-(WEEKDAY(DATE(YEAR(DATEVALUE(Visit_Date_Time__c)),11,7))-1))+10/24 /*Or if the date/time is after the first Sunday in November (start of wintertime)*/
+),
+IF(HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))=0,&quot;12&quot;,
+TEXT(
+HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))
+-IF(HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))&gt;23,24,0)-
+IF(HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))
+-IF(HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))&gt;23,24,0)&gt;12, 12,0)))+&quot;:&quot;+
+LPAD(TEXT(MINUTE( TIMEVALUE(Visit_Date_Time__c  ))),2, &quot;0&quot;)+
+IF(HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))
+-IF(HOUR(TIMEVALUE(Visit_Date_Time__c-8/24))&gt;23,24,0)&gt;11, &quot; P&quot;,&quot; A&quot;) /*return the time portion and offset it by 8 hours for wintertime*/
+,
+IF(HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))=0,&quot;12&quot;,
+TEXT(
+HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))
+-IF(HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))&gt;23,24,0)-
+IF(HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))
+-IF(HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))&gt;23,24,0)&gt;12,12,0)))
++&quot;:&quot;+
+LPAD(TEXT(MINUTE( TIMEVALUE(Visit_Date_Time__c ))),2, &quot;0&quot;)+
+IF(HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))
+-IF(HOUR(TIMEVALUE(Visit_Date_Time__c-7/24))&gt;23,24,0)&gt;11, &quot; P&quot;,&quot; A&quot;) /*return the time portion and offset it by 7 hours for summertime*/
+)
++&quot;M&quot;
+
+,
+TEXT(IF(HOUR(Visit_Time__c )&gt;12,HOUR( Visit_Time__c)-12,IF(HOUR( Visit_Time__c )=0,12,HOUR( Visit_Time__c ) )))&amp;&quot;:&quot;&amp; IF(MINUTE(Visit_Time__c )&lt;1,TEXT(MINUTE( Visit_Time__c ))&amp;&quot;&quot;&amp;TEXT(MINUTE( Visit_Time__c )),TEXT(MINUTE( Visit_Time__c )))&amp;&quot; &quot;&amp; IF(HOUR(Visit_Time__c)&lt;12,&quot;AM&quot;,IF(HOUR( Visit_Time__c )=24,&quot;AM&quot;,&quot;PM&quot;))
+)</formula>
+    <label>Visit Time (Formatted)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

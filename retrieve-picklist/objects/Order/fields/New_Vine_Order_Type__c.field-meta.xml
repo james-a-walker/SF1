@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Vine_Order_Type__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>CMBO-for an order that has both wine and non-wine items (e.g., wine glasses)
+EMER-for the Emergency Legislation allowing consumers to order if present at the winery
+GSET-for pre-packed Gift Sets, with one SKU for entire set
+STND-for normal orders</inlineHelpText>
+    <label>New Vine Order Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CMBO</fullName>
+                <default>false</default>
+                <label>CMBO</label>
+            </value>
+            <value>
+                <fullName>EMER</fullName>
+                <default>false</default>
+                <label>EMER</label>
+            </value>
+            <value>
+                <fullName>GSET</fullName>
+                <default>false</default>
+                <label>GSET</label>
+            </value>
+            <value>
+                <fullName>STND</fullName>
+                <default>false</default>
+                <label>STND</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WH_Tax__c</fullName>
+    <label>WH - Tax</label>
+    <type>Currency</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter applicable taxes for WH orders here.  Once entered in this field, in QuickBooks add these fees as the line item: NonCASalesTax</inlineHelpText>
+    <precision>10</precision>
+    <scale>2</scale>
+    <required>false</required>
+</CustomField>

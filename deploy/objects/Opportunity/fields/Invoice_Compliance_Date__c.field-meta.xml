@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Invoice_Compliance_Date__c</fullName>
+    <label>Invoice Compliance Date</label>
+    <type>Date</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter the date the invoice was sent to DH Wine Compliance.</inlineHelpText>
+    <required>false</required>
+</CustomField>

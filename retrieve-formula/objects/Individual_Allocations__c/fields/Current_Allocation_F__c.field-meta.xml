@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Current_Allocation_F__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( Product_Units__c &gt; 0  &amp;&amp;   Smart_Product__r.Product__r.ProductCode == &apos;CS233S&apos; ,
+Product_Description__c &amp;&quot;, &quot; &amp; TEXT(Product_Units__c) &amp; &quot; - &quot; &amp; Unit_of_Measure__c &amp; &quot; bottle at $&quot; &amp; TEXT(Account_Price__c) &amp; &quot; each. &quot;,
+IF( Product_Units__c &gt; 0  &amp;&amp;   Smart_Product__r.Product__r.ProductCode != &apos;CS233S&apos; ,
+Product_Description__c &amp;&quot;, &quot; &amp; TEXT(Product_Units__c) &amp; &quot; - &quot; &amp; Unit_of_Measure__c &amp; &quot; cases at $&quot; &amp; TEXT(Account_Price__c) &amp; &quot; each. &quot;,&quot;&quot;))
+
+
+
+/* NOTE: IF( Product_Units__c &gt; 0 ,
+Product_Description__c &amp;&quot;, &quot; &amp; TEXT(Product_Units__c) &amp; &quot; - &quot; &amp; Unit_of_Measure__c &amp; &quot; cases at $&quot; &amp; TEXT(Account_Price__c) &amp; &quot; each. &quot;,
+&quot;&quot;) -- Yanni requested changing the word cases to bottle on &apos;Current CS 3S Allocation &apos; only 07/14/2022 */</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Used by the ETL to update concatenated allocation fields.</inlineHelpText>
+    <label>Current Allocation F</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

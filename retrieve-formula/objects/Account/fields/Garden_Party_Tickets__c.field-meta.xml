@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Garden_Party_Tickets__c</fullName>
+    <externalId>false</externalId>
+    <label>Garden Party Tickets (Current Year)</label>
+    <summarizedField>Opportunity.GP_Tickets_Current_Year__c</summarizedField>
+    <summaryForeignKey>Opportunity.AccountId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

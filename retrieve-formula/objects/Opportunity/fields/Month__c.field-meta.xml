@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Month__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(TEXT(MONTH(CloseDate))= TEXT(1), &quot;January&quot;, IF(TEXT(MONTH(CloseDate))=TEXT(2), &quot;February&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(3), &quot;March&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(4), &quot;April&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(5), &quot;May&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(6), &quot;June&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(7), &quot;July&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(8), &quot;August&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(9), &quot;September&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(10), &quot;October&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(11), &quot;November&quot;,  IF(TEXT(MONTH(CloseDate))=TEXT(12), &quot;December&quot;, &quot; &quot;) ) ) ) ) ) ) ) ) ) )  )</formula>
+    <label>Month</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

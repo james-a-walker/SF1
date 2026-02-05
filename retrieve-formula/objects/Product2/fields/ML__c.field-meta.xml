@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ML__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISPICKVAL(Bottle_Size__c, &quot;750ml&quot;),
+  750 * Bottles_Per_Case__c,
+  IF(ISPICKVAL(Bottle_Size__c, &quot;&lt;n/a&gt;&quot;),
+    0,
+    IF(ISPICKVAL(Bottle_Size__c, &quot;1.5L&quot;),
+      1500 * Bottles_Per_Case__c,
+      IF(ISPICKVAL(Bottle_Size__c, &quot;375ml&quot;),
+         375 * Bottles_Per_Case__c,
+         IF(ISPICKVAL(Bottle_Size__c, &quot;3L&quot;),
+            3000 * Bottles_Per_Case__c,
+            IF(ISPICKVAL(Bottle_Size__c, &quot;6L&quot;),
+               6000 * Bottles_Per_Case__c,
+               IF(ISPICKVAL(Bottle_Size__c, &quot;9L&quot;),
+                  9000 * Bottles_Per_Case__c,
+                  IF(ISPICKVAL(Bottle_Size__c, &quot;magnum&quot;),
+                     1500 * Bottles_Per_Case__c,
+                     0
+                    )
+                 )
+              )
+           )
+        )
+      )
+    )
+ )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>ML</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

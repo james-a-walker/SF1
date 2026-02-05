@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Date_formatted__c</fullName>
+    <externalId>false</externalId>
+    <formula>DATEVALUE(Visit_Date_Time__c)</formula>
+    <label>Visit Date (formatted)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alt_First_Name__c</fullName>
+    <label>Alt First Name</label>
+    <type>Text</type>
+    <description>Migrated from source org</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Alternate Contact First Name</inlineHelpText>
+    <length>25</length>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

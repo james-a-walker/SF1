@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opp_ID__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(AND(
+Account__c =   Account__r.Opportunity__r.AccountId,
+Beginning_Date__c &lt;=  Account__r.Opportunity__r.CloseDate, 
+End_Date2__c &gt;=  Account__r.Opportunity__r.CloseDate),
+Account__r.Opportunity__r.Id,
+NULL)</formula>
+    <label>Opp ID</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
